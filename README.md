@@ -28,6 +28,29 @@ The model is called through OpenRouter. To use another provider with OpenAI-styl
 
 The model's instructions are in `claim_extractor/prompt.md`.
 
+## Results
+
+Run on 18 December 2026 with `meta/muse-ember-1.1`, on a sample of 30 emails about one storm:
+
+| Outcome | Emails |
+| --- | --- |
+| Clean | 21 (70%) |
+| Flagged for the clerk | 9 (30%) |
+| Total | 30 |
+
+Why claims were flagged:
+
+| Reason | Claims |
+| --- | --- |
+| Policy number missing (3) or written without `HP` (2) | 5 |
+| Address missing (1) or without state and ZIP (2) | 3 |
+| No specific incident date, only "this weekend" | 2 |
+
+The reasons add up to 10 because one claim had both a policy number and an address problem.
+
+Clean means the fields are present and correctly formatted. It does not confirm that the policy exists
+or that the claim is not a duplicate. Clerk time was not measured.
+
 ## Rules
 
 - `hp 123456` and `HP123456` are rewritten as `HP-123456`. A number without `HP` is flagged.
