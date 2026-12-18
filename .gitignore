@@ -1,0 +1,12 @@
+# Claim data contains personal information: never commit it
+data/
+output/
+*.csv
+
+# Secrets
+.env
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
