@@ -58,6 +58,37 @@ or that the claim is not a duplicate. Clerk time was not measured.
 - The policy number, street, city and ZIP must appear in the email, so invented values are flagged.
 - If the model fails on an email, that email is flagged, not dropped.
 
+## Check the claims portal
+
+Looks up each extracted claim in the Legacy Claims Portal, without changing anything there. Set up once:
+
+    python3 -m venv .venv
+    .venv/bin/python -m pip install playwright
+    .venv/bin/python -m playwright install chromium
+
+With the portal running, check the newest extractor results:
+
+    .venv/bin/python -m claim_extractor.portal_match
+
+This saves `existing_claim_matches.csv` next to them. A claim is already filed only when the policy number
+and the loss date both agree. `already_filed` is `yes`, `no` or an error, and `notes` gives the details.
+If a policy number is just six digits, `HP-` is added before searching and `notes` says so.
+
+### Common errors
+
+An error means the claim could not be checked. Do not treat it as `no`.
+
+| `already_filed` | What happened | What to do |
+| --- | --- | --- |
+| `error: missing policy number` | The email has no policy number | Ask the customer or look it up |
+| `error: invalid policy number` | The number is not in `HP-XXXXXX` format | Check it against the email |
+| `error: missing loss date` | The policy has portal claims, but the email gives no specific date | Ask the customer for the date |
+| `error: portal timed out` | The portal did not answer in time | Run the check again |
+| `error: portal not reachable` | The portal could not be opened | Start the portal and run again |
+| `error: unexpected portal response` | The portal page had an unexpected layout or message | Check whether the portal changed |
+
+If every search fails because of the portal, nothing is saved.
+
 ## Test
 
     python3 -m unittest
