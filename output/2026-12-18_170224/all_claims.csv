@@ -1,0 +1,31 @@
+email_id,policy_number,address,incident_date,needs_review,reasons
+HCE-001,HP-100112,"418 Ridgeview Dr, Allen, TX 75002",12-12-2026,no,
+HCE-002,HP-100389,"7730 Stonebrook Pkwy, Frisco, TX 75034",12-12-2026,no,
+HCE-003,HP-100047,"2214 Bluebonnet Trail, McKinney, TX 75071",12-12-2026,no,
+HCE-004,HP-100205,"1609 Cottonwood Ln, Plano, TX 75023",12-12-2026,no,
+HCE-005,HP-100457,"3321 Cedar Elm Ct, Richardson, TX 75082",12-12-2026,no,
+HCE-006,HP-100231,"905 Pecan Hollow Dr, McKinney, TX 75069",12-12-2026,no,
+HCE-007,,"2507 Mockingbird Ln, Denton, TX 76209",12-12-2026,yes,policy number missing
+HCE-008,100274,"1122 Brookhaven Dr, Allen, TX 75013",12-12-2026,yes,policy number '100274' is not in HP-XXXXXX format
+HCE-009,HP-100338,"4416 Willow Bend Rd, Plano, TX 75093",12-12-2026,no,
+HCE-010,HP-100512,"6218 Lakecrest Dr, Frisco, TX 75036",12-12-2026,no,
+HCE-011,HP-100166,"819 Primrose Ln, McKinney, TX 75071",12-12-2026,no,
+HCE-012,HP-100318,"2840 Sunflower Dr, Plano, TX 75074",12-12-2026,no,
+HCE-013,HP-100421,"1435 Hackberry Dr, Denton, TX 76210",12-12-2026,no,
+HCE-014,HP-100093,"5102 Shady Oak Ln, Richardson, TX 75080",,yes,date of incident missing or not a specific day
+HCE-015,HP-100147,"3009 Silver Maple Dr, Frisco, TX 75033",12-12-2026,no,
+HCE-016,100536,"722 Bluestem Way, Allen",12-12-2026,yes,"policy number '100536' is not in HP-XXXXXX format; address is missing state, zip"
+HCE-017,HP-100288,"2316 Larkspur Dr, McKinney, TX 75072",12-12-2026,no,
+HCE-018,,"6640 Ranch Gate Rd, Frisco, TX 75035",12-12-2026,yes,policy number missing
+HCE-019,HP-100402,"4812 Briarwood Ln, Plano, TX 75024",12-12-2026,no,
+HCE-020,HP-100577,"1938 Twin Creeks Dr, Allen, TX 75013",12-12-2026,no,
+HCE-021,HP-100059,,12-12-2026,yes,address missing
+HCE-022,HP-100133,"3417 Shadow Creek Dr, McKinney",12-12-2026,yes,"address is missing state, zip"
+HCE-023,HP-100524,"2105 Oak Meadow Dr, Richardson, TX 75081",12-12-2026,no,
+HCE-024,HP-100190,"1270 Juniper Ct, Frisco, TX 75033",12-12-2026,no,
+HCE-025,HP-100363,"5590 Hillcrest Rd, Denton, TX 76208",,yes,date of incident missing or not a specific day
+HCE-026,,"917 Meadowlark Ln, Plano, TX 75075",12-12-2026,yes,policy number missing
+HCE-027,HP-100445,"3804 Elk Ridge Dr, Frisco, TX 75034",12-12-2026,no,
+HCE-028,HP-100299,"2731 Rosewood Dr, Richardson, TX 75080",12-12-2026,no,
+HCE-029,HP-100081,"1847 Kingsbridge Dr, McKinney, TX 75070",12-12-2026,no,
+HCE-030,HP-100553,"4029 Prairie View Dr, Denton, TX 76226",12-12-2026,no,

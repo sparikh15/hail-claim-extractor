@@ -1,7 +1,10 @@
 # Claim data contains personal information: never commit it
 data/
-output/
+output/*
 *.csv
+# Exception: sample run on made-up emails
+!output/2026-12-18_170224/
+!output/2026-12-18_170224/*.csv
 
 # Secrets
 .env

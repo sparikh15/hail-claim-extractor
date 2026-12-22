@@ -93,4 +93,5 @@ If every search fails because of the portal, nothing is saved.
 
     python3 -m unittest
 
-Claim data is personal information. `data/`, `output/` and all CSV files are ignored by git.
+Claim data is personal information. `data/`, `output/` and all CSV files are ignored by git. The one exception
+is `output/2026-12-18_170224/`, a sample run on made-up emails.
