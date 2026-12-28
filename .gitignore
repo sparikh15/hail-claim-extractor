@@ -2,9 +2,11 @@
 data/
 output/*
 *.csv
-# Exception: sample run on made-up emails
+# Exceptions: sample runs on made-up data
 !output/2026-12-18_170224/
 !output/2026-12-18_170224/*.csv
+!output/2026-12-28_150727/
+!output/2026-12-28_150727/*.csv
 
 # Secrets
 .env

@@ -120,8 +120,11 @@ Run the portal check first, and start with `--dry-run`, which fills forms but ne
     .venv/bin/python -m claim_extractor.filing_run --emails emails.csv --policy-list policy_list_export.csv --dry-run
 
 It saves a filing run log with one line per claim, and a clerk review queue with every review email and its reason.
+The outcome is `filed`, `review`, or `failed` when filing was due but did not finish. Failed claims are also queued.
 
-### Result on the 30 sample emails
+A real run is refused until the checks under [Approval](#approval) pass and the owner has approved it.
+
+### Result on the 30 original sample emails
 
 Full run on 22 December 2026. A dry run on 28 December gave the same result for every claim.
 
@@ -160,14 +163,69 @@ The most likely causes are the wrong version of the policy list, or names and ad
 replaced. Whoever exported the list needs to confirm which. Until then, sending these claims to a clerk is the
 right outcome, and the counts should be redone if a corrected list arrives.
 
-Submitting a claim and reading back its number have not been tested yet.
+### Result on adjusted sample emails
+
+The original emails, the local portal and the policy list named different people, so for this project the emails and
+the portal's claims were edited to agree with the policy list. One claim was left wrong on purpose. **This shows that
+the agent works. It does not show that the original data was right.**
+
+Real run on 28 December 2026, after a dry run with the same split and the owner's approval:
+
+| Outcome | Claims |
+| --- | --- |
+| Filed | 9 |
+| Review: damage type unclear, such as roof and gutters | 9 |
+| Review: no policy number | 3 |
+| Review: address missing or incomplete | 3 |
+| Review: no storm date | 3 |
+| Review: sender is not on the policy (a tenant, and the one left wrong) | 2 |
+| Review: policy number written without `HP` | 1 |
+| Total | 30 |
+
+Every filed claim was compared with the policy list afterwards. Policy number, name, date, damage type and address
+were correct on all nine, and no policy has two claims for the same date. The log, clerk queue and approval are in
+`output/2026-12-28_150727/`.
+
+One of the three claims without a storm date is already in the portal. The model gave no date this time, because the
+email only says when the customer phoned, so it could not be matched as `already filed`. It still went to review.
 
 ## Approval
 
-A real run submits claims to the portal, so it needs a dry run, a check of the filled forms and the owner's approval
-first.
+**Status: approved for the adjusted sample on the local portal only.** The owner approved it on 28 December 2026, before
+the real run, as recorded in `output/2026-12-28_150727/approval.json`. Real customer claims are **not approved**, and
+need every open row below done first.
 
-**What happened, in order**
+| Needed before a real run | Status |
+| --- | --- |
+| No extracted detail is wrong | Done on the adjusted emails, with one warning about a missing date |
+| The policy list is correct | Passes on the adjusted sample. **Open** for the original data: 0 of 27 senders matched |
+| Names on already filed claims agree with the policy list | Passes on the adjusted sample. **Open** for the original data: all 8 policies differed |
+| Existing claims are looked up again just before filing | Done, tested |
+| Submit works and the claim number is read back | Done on a throwaway copy of the local portal |
+| Failed claims are logged apart from reviews | Done, tested |
+| Portal login works | **Open:** the local portal has no login to test |
+| Form and login are tried on the insurer's own portal | **Open:** only the local copy has been used |
+| Dry run on the final files, with its log read by the owner | Done for the adjusted sample. **Open** for real claims |
+| Repo is private before any real customer data is used | **Open:** the repo is public |
+| Owner's sign-off | Done for the adjusted sample. **Open** for real claims |
+
+### How it is enforced
+
+Every filing run first checks the extraction against the emails, and the policy list against the senders and the names
+on claims already in the portal. A real run is refused if a check fails, if nobody has approved it, or if any input
+file has changed since the approval. A wrong detail counts as a failure. A detail that may have been missed is only a
+warning, because claims with missing details go to review anyway. The other rows in the table are for the owner to confirm.
+
+Names are used only to check the policy list. A claim still counts as already filed on policy number and date alone.
+
+### How to approve
+
+1. Do a dry run on the final files and read its log.
+2. Run the same command with `--approve "Your Name"` in place of `--dry-run`. It files nothing. It saves your name, the
+   time, the dry-run log and a fingerprint of each input file to `approval.json` in the run folder.
+3. Run the command again with neither option to file the claims.
+
+### What has been checked so far
 
 1. **22 December 2026, before the real run:** one made-up claim was filled in a visible browser and paused before
    Submit. The policy number and address on the form matched the policy list.
@@ -178,17 +236,18 @@ first.
 4. **28 December 2026, form check:** because the dry run filled no forms, six made-up claims were run in dry-run mode
    against a throwaway copy of the portal.
 
+5. **28 December 2026, submit test:** made-up claims were really submitted to a throwaway portal. The claim number was
+   read back, the saved claim had the right details, and running it again filed nothing twice.
+
+6. **28 December 2026, approved real run:** a dry run on the adjusted sample was approved by the owner, then nine claims
+   were filed in the local portal and 21 went to review.
+
 **What the form check showed**
 
 - Five forms were filled, one for each damage type. Policy number, policyholder name, loss date, address and damage
   type were all correct on every form, with the name and address taken from the policy list.
 - The sixth claim had a wrong address. It went to review and its form was never filled.
 - The portal had the same number of claims before and after.
-
-**Not checked:** pressing Submit, reading the claim number from the confirmation page, and the portal login.
-
-**Approval for the next real run:** not given yet. The owner should add their name, the date and the dry-run log they
-checked here before running without `--dry-run`.
 
 ## Key prompt
 
@@ -255,5 +314,5 @@ Reply with one JSON object and nothing else, with exactly these keys:
 
     python3 -m unittest
 
-Claim data is personal information. `data/`, `output/` and all CSV files are ignored by git. The one exception
-is `output/2026-12-18_170224/`, a sample run on made-up emails.
+Claim data is personal information. `data/`, `output/` and all CSV files are ignored by git. The
+exceptions are `output/2026-12-18_170224/` and `output/2026-12-28_150727/`, sample runs on made-up data.

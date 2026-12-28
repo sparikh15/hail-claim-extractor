@@ -2,7 +2,8 @@
 
     .venv/bin/python -m claim_extractor.filing_run --emails emails.csv --policy-list policy_list_export.csv --dry-run
 
-Without --dry-run, claims are really submitted to the portal.
+Do a dry run first, check its log, then approve with --approve "Your Name". Without either option, claims are
+really submitted to the portal, which is refused unless the checks pass and these exact files were approved.
 """
 import argparse
 import csv
@@ -15,9 +16,12 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 from .__main__ import load_env, read_emails, safe_cell
+from .approval import NotApproved, approve, check_inputs, require_approval
 from .file_claim import StopFiling, file_claim, log_in
 from .portal_match import add_missing_prefix, find_claims_file, is_already_filed, search_portal
 from .route_claim import ALREADY_FILED, FILE, REVIEW, find_policy_row, route_claim
+
+FAILED = "failed"  # filing was tried or due but did not finish; the claim still goes to the clerk
 
 LOG_COLUMNS = ("claim_id", "policy_number", "outcome", "claim_number_or_reason", "time")
 QUEUE_COLUMNS = ("claim_id", "reason", "policy_number", "from_name", "from_email", "received_at", "subject", "body")
@@ -122,15 +126,15 @@ def run(joined, policies, out_dir, dry_run):
             try:
                 outcome, detail = handle_claim(claim, match, email, policies, portal_page, dry_run)
             except StopFiling as error:
-                outcome, detail = REVIEW, str(error)
+                outcome, detail = FAILED, str(error)
                 stopped = stopped or detail
             except Exception as error:  # one bad claim must not cost the others their log line
-                outcome, detail = REVIEW, f"not filed: {str(error).splitlines()[0] if str(error) else repr(error)}"
+                outcome, detail = FAILED, f"not filed: {str(error).splitlines()[0] if str(error) else repr(error)}"
             policy = add_missing_prefix(claim["policy_number"])[0]
             log.writerow([safe_cell(v) for v in (claim["email_id"], policy, outcome, detail,
                                                  f"{datetime.now():%Y-%m-%d %H:%M:%S}")])
             log_file.flush()  # keep what has been filed on record even if the run is cut short
-            if outcome == REVIEW:
+            if outcome in (REVIEW, FAILED):
                 queue.writerow([safe_cell(v) for v in (claim["email_id"], detail, policy, email["from_name"],
                                                        email["from_email"], email["received_at"],
                                                        email["subject"], email["body"])])
@@ -145,16 +149,26 @@ def main():
     parser.add_argument("--emails", type=Path, required=True)
     parser.add_argument("--policy-list", type=Path, required=True)
     parser.add_argument("--run", type=Path, help="extractor run folder (default: the newest)")
-    parser.add_argument("--dry-run", action="store_true", help="fill forms but never submit them")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--dry-run", action="store_true", help="fill forms but never submit them")
+    mode.add_argument("--approve", metavar="NAME", help="record your approval of a real run, filing nothing now")
     args = parser.parse_args()
     load_env()
     claims_file = find_claims_file(args.run)
     try:
-        joined = join_inputs(read_csv(claims_file), read_csv(claims_file.parent / "existing_claim_matches.csv"),
+        files = {"claims": claims_file, "phone matches": claims_file.parent / "existing_claim_matches.csv",
+                 "emails": args.emails, "policy list": args.policy_list}
+        joined = join_inputs(read_csv(claims_file), read_csv(files["phone matches"], ("portal_insured_name",)),
                              read_emails(args.emails))
         policies = read_csv(args.policy_list, POLICY_COLUMNS)
+        problems = check_inputs(joined, policies)
+        if args.approve is not None:
+            print(f"Approval saved to {approve(args.approve, files, claims_file.parent, problems)}")
+            return
+        if not args.dry_run:
+            require_approval(files, claims_file.parent, problems)
         log_path, queue_path, counts = run(joined, policies, claims_file.parent, args.dry_run)
-    except (OSError, ValueError) as error:
+    except (OSError, ValueError, NotApproved) as error:
         sys.exit(f"Error: {error}")
     print(f"\n{sum(counts.values())} of {len(joined)} claims logged: "
           + ", ".join(f"{count} {outcome}" for outcome, count in counts.items()))

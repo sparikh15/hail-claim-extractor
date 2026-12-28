@@ -27,7 +27,7 @@ RESULT_ROWS = "#tblResults tr:has(td)"  # the header row has only <th> cells, so
 MESSAGE = "#lblMessage"
 ENTERED_BY = '#tblClaimDetail tr:has(th:text-is("Entered By")) td'
 
-MATCH_COLUMNS = ("extracted_policy", "extracted_loss_date", "already_filed", "portal_loss_date",
+MATCH_COLUMNS = ("extracted_policy", "extracted_loss_date", "already_filed", "portal_loss_date", "portal_insured_name",
                  "portal_claim_number", "channel", "entered_by", "notes")
 
 # already_filed is "yes", "no" or one of the errors below. Notes always starts with the matching detail.
@@ -89,6 +89,7 @@ def search_portal(page, policy):
         results.append({
             "claim_number": cells["Claim No"],
             "policy": cells["Policy No"],
+            "insured": cells["Insured"],
             "loss_date": cells["Loss Date"],
             "peril": cells["Peril"],
             "channel": cells["Channel"],
@@ -168,6 +169,8 @@ def check_claim(page, claim):
         "already_filed": filed,
         # Every date the policy search found, match or not, written like extracted_loss_date.
         "portal_loss_date": "; ".join(portal_date_to_extracted(row["loss_date"]) for row, _ in checked),
+        # Used only to check the policy list, never to decide whether a claim is already filed.
+        "portal_insured_name": "; ".join(row["insured"] for row, _ in checked),
         "portal_claim_number": "; ".join(m["claim_number"] for m in matches),
         "channel": "; ".join(m["channel"] for m in matches),
         "entered_by": "; ".join(m["entered_by"] for m in matches),

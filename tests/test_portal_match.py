@@ -8,7 +8,7 @@ except ImportError:  # Playwright is only installed in .venv
     pm = None
 
 # Made-up data.
-ROW = {"claim_number": "CLM-T-1", "policy": "HP-999999", "loss_date": "03/04/2026", "peril": "HAIL - ROOF",
+ROW = {"claim_number": "CLM-T-1", "policy": "HP-999999", "insured": "Example, Pat", "loss_date": "03/04/2026", "peril": "HAIL - ROOF",
        "channel": "PHONE", "entered_by": "TESTER"}
 
 
