@@ -1,0 +1,31 @@
+claim_id,policy_number,outcome,claim_number_or_reason,time
+HCE-001,HP-100112,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-002,HP-100389,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-003,HP-100047,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-004,HP-100205,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-005,HP-100457,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-006,HP-100231,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-007,,review,"no policy number, and sender name is not on the policy list",2026-12-28 14:45:50
+HCE-008,HP-100274,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-009,HP-100338,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-010,HP-100512,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-011,HP-100166,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-012,HP-100318,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-013,HP-100421,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-014,HP-100093,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy; storm date is missing or invalid,2026-12-28 14:45:50
+HCE-015,HP-100147,review,already filed,2026-12-28 14:45:50
+HCE-016,HP-100536,review,sender is not the policyholder or co-insured; damage address is missing or incomplete,2026-12-28 14:45:50
+HCE-017,HP-100288,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-018,,review,"no policy number, and sender name is not on the policy list",2026-12-28 14:45:50
+HCE-019,HP-100402,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-020,HP-100577,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-021,HP-100059,review,sender is not the policyholder or co-insured; damage address is missing or incomplete,2026-12-28 14:45:50
+HCE-022,HP-100133,review,sender is not the policyholder or co-insured; damage address is missing or incomplete,2026-12-28 14:45:50
+HCE-023,HP-100524,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-024,HP-100190,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-025,HP-100363,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy; storm date is missing or invalid,2026-12-28 14:45:50
+HCE-026,,review,"no policy number, and sender name is not on the policy list",2026-12-28 14:45:50
+HCE-027,HP-100445,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-028,HP-100299,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-029,HP-100081,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50
+HCE-030,HP-100553,review,sender is not the policyholder or co-insured; damage address differs from the policy; ZIP code differs from the policy,2026-12-28 14:45:50

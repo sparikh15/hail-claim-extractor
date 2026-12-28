@@ -112,6 +112,84 @@ reason written down. The rule is in `claim_extractor/route_claim.py`.
 short look. A wrong filing puts a claim on the wrong policy or creates a duplicate, and someone then has to notice
 it, undo it and explain it to the customer. So the rule accepts too many reviews to avoid a wrong filing.
 
+## Filing run
+
+Checks each claim against the policy list, files the certain ones in the portal and queues the rest for a clerk.
+Run the portal check first, and start with `--dry-run`, which fills forms but never submits them:
+
+    .venv/bin/python -m claim_extractor.filing_run --emails emails.csv --policy-list policy_list_export.csv --dry-run
+
+It saves a filing run log with one line per claim, and a clerk review queue with every review email and its reason.
+
+### Result on the 30 sample emails
+
+Full run on 22 December 2026. A dry run on 28 December gave the same result for every claim.
+
+| Outcome | Claims |
+| --- | --- |
+| Filed | 0 |
+| Review: already filed | 1 |
+| Review: any other reason | 29 |
+| Total | 30 |
+
+Most common reasons (a claim can have several):
+
+| Reason | Claims |
+| --- | --- |
+| Sender is not the policyholder or co-insured | 26 |
+| Damage address differs from the policy | 23 |
+| ZIP code differs from the policy | 23 |
+| No policy number, and the sender is not on the policy list | 3 |
+| Damage address is missing or incomplete | 3 |
+| Storm date is missing or invalid | 2 |
+| Already filed | 1 |
+
+### Is 0 filed a real result?
+
+It is what the rules give for this policy list, but it does not show how many claims can really be filed. The list
+disagrees with almost every email, which points to a data problem.
+
+- **Not a lookup fault:** 27 of the 30 claims have a policy number, and all 27 numbers are on the list.
+- **People do not match:** none of those 27 senders is named on the policy they quote.
+- **Addresses do not match:** none of the damaged addresses appears anywhere in the list's 600 policies.
+- **One link:** a tenant's email names their landlord, who is the policyholder on the policy it quotes and holds no
+  other policy on the list. So the list is not wholly unrelated to these emails. That claim still goes to a clerk,
+  because the sender is a tenant and the address differs.
+
+The most likely causes are the wrong version of the policy list, or names and addresses in the list that were
+replaced. Whoever exported the list needs to confirm which. Until then, sending these claims to a clerk is the
+right outcome, and the counts should be redone if a corrected list arrives.
+
+Submitting a claim and reading back its number have not been tested yet.
+
+## Approval
+
+A real run submits claims to the portal, so it needs a dry run, a check of the filled forms and the owner's approval
+first.
+
+**What happened, in order**
+
+1. **22 December 2026, before the real run:** one made-up claim was filled in a visible browser and paused before
+   Submit. The policy number and address on the form matched the policy list.
+2. **22 December 2026, real run:** the owner asked for it, but no dry run had been done first. That was a missed step.
+   It did no harm: all 30 claims went to review, the portal was never opened and nothing was submitted.
+3. **28 December 2026, dry run:** all 30 claims went to review again, so no forms were filled. The log is
+   `output/2026-12-18_170224/filing_run_log_2026-12-28_144550_dry_run.csv`.
+4. **28 December 2026, form check:** because the dry run filled no forms, six made-up claims were run in dry-run mode
+   against a throwaway copy of the portal.
+
+**What the form check showed**
+
+- Five forms were filled, one for each damage type. Policy number, policyholder name, loss date, address and damage
+  type were all correct on every form, with the name and address taken from the policy list.
+- The sixth claim had a wrong address. It went to review and its form was never filled.
+- The portal had the same number of claims before and after.
+
+**Not checked:** pressing Submit, reading the claim number from the confirmation page, and the portal login.
+
+**Approval for the next real run:** not given yet. The owner should add their name, the date and the dry-run log they
+checked here before running without `--dry-run`.
+
 ## Key prompt
 
 This is what the model is told for every email. It only reads out details. Python code, not the model, makes the
