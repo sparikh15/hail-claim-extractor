@@ -43,13 +43,16 @@ def process(email, extractor):
     return {**email, **claim, "needs_review": "yes" if reasons else "no", "reasons": "; ".join(reasons)}
 
 
+def safe_cell(value):
+    """Stop spreadsheets running email text as a formula."""
+    return "'" + value if value.startswith(("=", "+", "-", "@")) else value
+
+
 def write_csv(path, columns, rows):
-    def safe(value):  # stop spreadsheets running email text as a formula
-        return "'" + value if value.startswith(("=", "+", "-", "@")) else value
     with open(path, "w", newline="", encoding="utf-8") as handle:
         writer = csv.writer(handle)
         writer.writerow(columns)
-        writer.writerows([safe(row[c]) for c in columns] for row in rows)
+        writer.writerows([safe_cell(row[c]) for c in columns] for row in rows)
 
 
 def new_run_folder(out_dir):

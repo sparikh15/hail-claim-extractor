@@ -27,7 +27,7 @@ RESULT_ROWS = "#tblResults tr:has(td)"  # the header row has only <th> cells, so
 MESSAGE = "#lblMessage"
 ENTERED_BY = '#tblClaimDetail tr:has(th:text-is("Entered By")) td'
 
-MATCH_COLUMNS = ("extracted_policy", "extracted_loss_date", "already_filed",
+MATCH_COLUMNS = ("extracted_policy", "extracted_loss_date", "already_filed", "portal_loss_date",
                  "portal_claim_number", "channel", "entered_by", "notes")
 
 # already_filed is "yes", "no" or one of the errors below. Notes always starts with the matching detail.
@@ -108,6 +108,10 @@ def portal_date_to_iso(text):
     return datetime.strptime(text, "%m/%d/%Y").strftime("%Y-%m-%d")
 
 
+def portal_date_to_extracted(text):
+    return datetime.strptime(text, "%m/%d/%Y").strftime("%d-%m-%Y")
+
+
 def extracted_date_to_iso(text):
     """Convert DD-MM-YYYY. Returns None if the claim has no usable date."""
     try:
@@ -162,6 +166,8 @@ def check_claim(page, claim):
         "extracted_policy": policy,
         "extracted_loss_date": loss_date,
         "already_filed": filed,
+        # Every date the policy search found, match or not, written like extracted_loss_date.
+        "portal_loss_date": "; ".join(portal_date_to_extracted(row["loss_date"]) for row, _ in checked),
         "portal_claim_number": "; ".join(m["claim_number"] for m in matches),
         "channel": "; ".join(m["channel"] for m in matches),
         "entered_by": "; ".join(m["entered_by"] for m in matches),

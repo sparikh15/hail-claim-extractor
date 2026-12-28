@@ -50,6 +50,13 @@ class PortalMatchTest(unittest.TestCase):
         for error in pm.ERROR_DETAILS:
             self.assertIn(f"`{error}`", readme)
 
+    def test_portal_loss_date_is_what_the_search_found(self):
+        self.assertEqual(self.check()[0]["portal_loss_date"], "04-03-2026")
+        self.assertEqual(self.check(day="05-03-2026")[0]["portal_loss_date"], "04-03-2026")  # found, not a match
+        self.assertEqual(self.check(rows=())[0]["portal_loss_date"], "")
+        self.assertEqual(self.check(rows=(ROW, {**ROW, "loss_date": "07/08/2026"}))[0]["portal_loss_date"],
+                         "04-03-2026; 08-07-2026")
+
     def test_prefix_added_only_to_six_digits(self):
         line, search = self.check(policy="999999")
         self.assertEqual(search.call_args[0][1], "HP-999999")

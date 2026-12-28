@@ -7,7 +7,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 
 from claim_extractor.__main__ import run
-from claim_extractor.extractor import ConfigError, ExtractionError, Extractor, parse_reply
+from claim_extractor.extractor import SYSTEM_PROMPT, ConfigError, ExtractionError, Extractor, parse_reply
 from claim_extractor.validator import validate
 
 # All people, addresses and policy numbers here are made up.
@@ -65,6 +65,10 @@ class ValidatorTest(unittest.TestCase):
 
 
 class ParseTest(unittest.TestCase):
+    def test_readme_copy_of_the_prompt_is_current(self):
+        readme = (Path(__file__).parent.parent / "README.md").read_text()
+        self.assertIn(SYSTEM_PROMPT.strip(), readme)
+
     def test_fenced_json_and_nulls(self):
         reply = parse_reply("```json\n" + json.dumps({**GOOD, "zip": None}) + "\n```")
         self.assertEqual((reply["zip"], reply["city"]), ("", "Plano"))
