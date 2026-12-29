@@ -15,6 +15,10 @@ Needs Python 3.9+ and no packages. Copy `.env.example` to `.env`, add your OpenR
 
     python3 -m claim_extractor path/to/emails.csv
 
+To fill gaps the emails leave open, add the policy list and the known storm date:
+
+    python3 -m claim_extractor path/to/emails.csv --policy-list policy_list_export.csv --storm-date 12-12-2026
+
 To try one email and print the result without writing files, add `--only HCE-005`.
 
 Each run saves to its own dated folder, such as `output/2026-12-18_164500/`:
@@ -30,7 +34,7 @@ The model's instructions are in `claim_extractor/prompt.md`, and are copied unde
 
 ## Results
 
-Run on 18 December 2026 with `meta/muse-ember-1.1`, on a sample of 30 emails about one storm:
+Before gaps were filled in. Run on 18 December 2026 with `meta/muse-ember-1.1`, on a sample of 30 emails about one storm:
 
 | Outcome | Emails |
 | --- | --- |
@@ -53,9 +57,13 @@ or that the claim is not a duplicate. Clerk time was not measured.
 
 ## Rules
 
-- `hp 123456` and `HP123456` are rewritten as `HP-123456`. A number without `HP` is flagged.
-- "Saturday" or "yesterday" is resolved from the received date. "This weekend" alone is flagged.
+- `hp 123456`, `HP123456` and a bare `123456` are rewritten as `HP-123456`. Any other length is flagged.
+- "Saturday" or "yesterday" is resolved from the received date. "This weekend" alone is flagged,
+  unless `--storm-date` is given and the email says the storm or hail was that weekend.
 - The policy number, street, city and ZIP must appear in the email, so invented values are flagged.
+- With `--policy-list`, a missing state or ZIP is filled in from the policy list, but only if the policy number, sender,
+  street and every other address part given agree. A blank address is filled in only if the email says it is the same
+  address as on file. Filled-in values are marked under `notes` in `all_claims.csv`.
 - If the model fails on an email, that email is flagged, not dropped.
 
 ## Check the claims portal
@@ -309,6 +317,27 @@ Reply with one JSON object and nothing else, with exactly these keys:
   "date_phrase": string or null
 }
 ~~~
+
+## Eval
+
+Scores policy number, address and storm date against a clerk's answer key, using promptfoo. The target is 95%.
+
+    npm install --prefix evals
+    .venv/bin/python -m evals.run --emails emails.csv --answer-key key.csv --policy-list policy_list_export.csv --storm-date 12-12-2026
+
+The key needs the columns `email_id`, `policy_number`, `property_address` and `storm_date`. Each run saves a report in
+`evals/reports/`. Reports and the answer key are ignored by git.
+
+Result on the 30 original sample emails, 29 December 2026:
+
+| Run | Fields right | Result |
+| --- | --- | --- |
+| Before the extractor fixes | 83 of 90 (92.2%) | Fail |
+| After, from the emails alone | 85 of 90 (94.4%) | Fail |
+| After, with the policy list and storm date | 90 of 90 (100%) | Pass |
+
+The fixes were written after seeing these emails, so expect a lower score on new ones. Damage type and the decision to
+file or review are not scored.
 
 ## Test
 

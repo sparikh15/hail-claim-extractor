@@ -32,13 +32,13 @@ class ValidatorTest(unittest.TestCase):
                                  "address": "10 Test Oak Dr, Plano, TX 75000"})
 
     def test_policy_spelling_is_normalised(self):
-        for raw in ("hp 123456", "HP123456", "hp-123456"):
+        for raw in ("hp 123456", "HP123456", "hp-123456", "123456"):
             claim, reasons = check(text=TEXT.replace("HP-123456", raw), policy_number=raw)
             self.assertEqual((claim["policy_number"], reasons), ("HP-123456", []))
 
     def test_bad_policy(self):
         self.assertFlag("policy number missing", policy_number="")
-        for raw in ("123456", "HP-12345", "HP-1234567"):
+        for raw in ("12345", "1234567", "HP-12345", "HP-1234567"):
             self.assertFlag("not in HP-XXXXXX", text=TEXT.replace("HP-123456", raw), policy_number=raw)
         self.assertFlag("does not appear", policy_number="HP-999999")
         # a truncated copy must not pass as the real number

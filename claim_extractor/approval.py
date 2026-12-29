@@ -4,6 +4,7 @@ import json
 import re
 from datetime import datetime
 
+from .complete import ADDRESS_NOTE
 from .route_claim import find_policy_row, on_policy
 
 WEEKDAYS = ("monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday")
@@ -20,11 +21,12 @@ def _squash(text):
     return " ".join(text.lower().split())
 
 
-def extraction_problems(claim, email):
+def extraction_problems(claim, email, policy_row=None):
     """Compare one extracted claim with its email, without using the model.
 
     Returns (wrong, missing). A wrong detail could be filed, so it blocks a real run. A missing one is only a
-    warning, because route_claim already sends claims with missing details to review.
+    warning, because route_claim already sends claims with missing details to review. Address parts noted as completed
+    from the policy list are compared with policy_row instead.
     """
     text = email["subject"] + "\n" + email["body"].split("-----Original message-----")[0]
     wrong, missing = [], []
@@ -34,9 +36,12 @@ def extraction_problems(claim, email):
     if written != extracted:
         (wrong if extracted else missing).append(f"policy number: email has {sorted(written) or 'none'}, extracted {sorted(extracted) or 'none'}")
 
+    on_list = []
+    if ADDRESS_NOTE in claim.get("notes", "") and isinstance(policy_row, dict):
+        on_list = [_squash(policy_row[c]) for c in ("property_address", "city", "state", "zip_code")]
     address = re.sub(r",? ?\b[A-Z]{2}\b(?= [0-9]{5}|$)", ",", claim["address"])  # split the state from the ZIP
     for part in filter(None, (p.strip() for p in address.split(","))):
-        if _squash(part) not in _squash(text):
+        if _squash(part) not in _squash(text) and _squash(part) not in on_list:
             wrong.append(f"address: '{part}' is not in the email")
     if re.search(r"\bTX\s+[0-9]{5}\b", text) and not re.search(r"[0-9]{5}$", claim["address"]):
         missing.append("address: email has a ZIP code that was not extracted")
@@ -80,7 +85,7 @@ def check_inputs(joined, policies):
     """Print both checks and any warnings. Returns the problems that block a real run."""
     extraction, warnings = [], []
     for claim, _, email in joined:
-        wrong, missing = extraction_problems(claim, email)
+        wrong, missing = extraction_problems(claim, email, find_policy_row(claim, policies))
         extraction += [f"{claim['email_id']}: {p}" for p in wrong]
         warnings += [f"{claim['email_id']}: {p}" for p in missing]
     policy_list = policy_list_problems(joined, policies)

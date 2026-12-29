@@ -1,0 +1,9 @@
+{
+  "name": "hail-claim-extractor-evals",
+  "private": true,
+  "description": "promptfoo, with its own Node 24 because promptfoo does not support Node 25",
+  "devDependencies": {
+    "node": "24.24.0",
+    "promptfoo": "0.128.0"
+  }
+}

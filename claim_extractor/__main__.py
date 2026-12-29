@@ -1,4 +1,4 @@
-"""Usage: python3 -m claim_extractor emails.csv [--only HCE-005] [--out output]"""
+"""Usage: python3 -m claim_extractor emails.csv [--policy-list list.csv] [--storm-date DD-MM-YYYY] [--only HCE-005]"""
 import argparse
 import csv
 import os
@@ -7,12 +7,13 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
+from .complete import complete, read_policies
 from .extractor import ConfigError, ExtractionError, Extractor, email_text
 from .validator import validate
 
 EMAIL_COLUMNS = ("email_id", "received_at", "from_name", "from_email", "subject", "body")
 CLAIM_COLUMNS = ("email_id", "policy_number", "address", "incident_date")
-ALL_COLUMNS = CLAIM_COLUMNS + ("needs_review", "reasons")
+ALL_COLUMNS = CLAIM_COLUMNS + ("needs_review", "reasons", "notes")
 FLAG_COLUMNS = CLAIM_COLUMNS + ("reasons", "from_name", "from_email", "received_at", "subject", "body")
 
 
@@ -33,14 +34,17 @@ def read_emails(path):
         return list(reader)
 
 
-def process(email, extractor):
+def process(email, extractor, policies=None, storm_date=None):
     """Always returns a row, so no email is silently dropped."""
     try:
-        claim, reasons = validate(extractor.extract(email), email_text(email), email["received_at"])
+        fields = extractor.extract(email)
+        claim, reasons = validate(fields, email_text(email), email["received_at"])
+        claim, reasons, notes = complete(claim, reasons, fields, email, policies, storm_date)
     except ExtractionError as error:
         claim = {"policy_number": "", "address": "", "incident_date": ""}
-        reasons = [f"extraction failed: {error}"]
-    return {**email, **claim, "needs_review": "yes" if reasons else "no", "reasons": "; ".join(reasons)}
+        reasons, notes = [f"extraction failed: {error}"], []
+    return {**email, **claim, "needs_review": "yes" if reasons else "no", "reasons": "; ".join(reasons),
+            "notes": "; ".join(notes)}
 
 
 def safe_cell(value):
@@ -68,9 +72,9 @@ def new_run_folder(out_dir):
             folder = out_dir / f"{stamp}_{count}"
 
 
-def run(emails, extractor, out_dir):
+def run(emails, extractor, out_dir, policies=None, storm_date=None):
     with ThreadPoolExecutor(max_workers=4) as pool:
-        rows = list(pool.map(lambda email: process(email, extractor), emails))
+        rows = list(pool.map(lambda email: process(email, extractor, policies, storm_date), emails))
     clean = [r for r in rows if not r["reasons"]]
     flagged = [r for r in rows if r["reasons"]]
     folder = new_run_folder(out_dir)
@@ -80,26 +84,36 @@ def run(emails, extractor, out_dir):
     return clean, flagged, folder
 
 
+def day_month_year(text):
+    datetime.strptime(text, "%d-%m-%Y")  # argparse reports the ValueError
+    return text
+
+
 def main():
     parser = argparse.ArgumentParser(prog="claim_extractor", description="Extract hail claims from emails.")
     parser.add_argument("emails", type=Path)
     parser.add_argument("--out", type=Path, default=Path("output"))
+    parser.add_argument("--policy-list", type=Path, help="complete addresses the email only gives in part")
+    parser.add_argument("--storm-date", type=day_month_year, metavar="DD-MM-YYYY",
+                        help='the known storm date, for emails that only say "this weekend"')
     parser.add_argument("--only", metavar="EMAIL_ID", help="run one email and print the result, writing no files")
     args = parser.parse_args()
     load_env()
     try:
         emails = read_emails(args.emails)
+        policies = read_policies(args.policy_list) if args.policy_list else None
         if args.only:
             emails = [e for e in emails if e["email_id"] == args.only]
             if not emails:
                 raise ConfigError(f"no email with id {args.only}")
-            row = process(emails[0], Extractor())
+            row = process(emails[0], Extractor(), policies, args.storm_date)
             for column in CLAIM_COLUMNS:
                 print(f"{column}: {row[column]}")
             print(f"status: {'FLAGGED: ' + row['reasons'] if row['reasons'] else 'clean'}")
+            print(f"notes: {row['notes'] or 'none'}")
             return
-        clean, flagged, folder = run(emails, Extractor(), args.out)
-    except (ConfigError, OSError) as error:
+        clean, flagged, folder = run(emails, Extractor(), args.out, policies, args.storm_date)
+    except (ConfigError, OSError, ValueError) as error:
         sys.exit(f"Error: {error}")
     print(f"Saved to {folder}")
     print(f"{len(clean)} clean claims, {len(flagged)} flagged for the clerk")

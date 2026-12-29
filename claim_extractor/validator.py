@@ -21,8 +21,8 @@ def check_policy(raw, text):
         return "", ["policy number missing"]
     if not _in_email(raw, text):
         return raw, [f"policy number '{raw}' does not appear in the email"]
-    # Case and separator are cosmetic. A missing HP prefix or wrong digit count is not.
-    match = re.fullmatch(r"HP[\s-]*([0-9]{6})", raw, re.IGNORECASE)
+    # Case, separator and a missing HP are cosmetic. A wrong digit count is not.
+    match = re.fullmatch(r"(?:HP[\s-]*|#\s*)?([0-9]{6})", raw, re.IGNORECASE)
     if not match:
         return raw, [f"policy number '{raw}' is not in HP-XXXXXX format"]
     return f"HP-{match.group(1)}", []

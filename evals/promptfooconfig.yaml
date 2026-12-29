@@ -1,0 +1,14 @@
+# Run with: .venv/bin/python -m evals.run --emails emails.csv
+description: Hail claim extraction against the Clerk Answer Key
+prompts:
+  - "Received: {{received_at}}\nSubject: {{subject}}\n\n{{body}}"
+providers:
+  # Calls the project's own extractor, so the real prompt.md, model and formatting are what gets scored.
+  - id: file://provider.py
+    label: extractor
+tests: file://dataset.py:generate_tests
+defaultTest:
+  assert:
+    - type: python
+      value: file://assertion.py
+sharing: false
