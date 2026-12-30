@@ -1,12 +1,10 @@
 # Claim data contains personal information: never commit it
 data/
-output/*
+output/
 *.csv
-# Exceptions: sample runs on made-up data
-!output/2026-12-18_170224/
-!output/2026-12-18_170224/*.csv
-!output/2026-12-28_150727/
-!output/2026-12-28_150727/*.csv
+# Exceptions: made-up sample data, and the results from it
+!sample_data/*.csv
+!results/**/*.csv
 
 # Secrets
 .env

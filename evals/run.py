@@ -1,6 +1,6 @@
 """Score the extractor against the Clerk Answer Key.
 
-    .venv/bin/python -m evals.run --emails emails.csv
+    .venv/bin/python -m evals.run --emails sample_data/emails.csv
 
 Sends every email to the model, then saves a report in evals/reports/. Exits with 1 if accuracy is under the target.
 """
@@ -18,7 +18,7 @@ from .dataset import generate_tests
 from .scoring import FIELDS, compare
 
 HERE = Path(__file__).resolve().parent
-ANSWER_KEY = HERE / "data" / "Clerk Answer Key for the 30 Sample Claim Emails.csv"
+ANSWER_KEY = HERE.parent / "sample_data" / "clerk_answer_key.csv"
 TARGET = 0.95
 
 

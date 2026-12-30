@@ -1,0 +1,31 @@
+email_id,policy_number,policyholder_name,storm_date,property_address,damage_type,expected_outcome,expected_review_reason,clerk_note
+HCE-001,HP-100112,Gary Lindqvist,2026-12-12,"418 Ridgeview Dr, Allen TX 75002",roof,filed,,
+HCE-002,HP-100389,Sandra Pruitt,2026-12-12,"7730 Stonebrook Pkwy, Frisco TX 75034",windows,filed,,Screens shredded too; the broken windows are the main damage
+HCE-003,HP-100047,Maria Delgado,2026-12-12,"2214 Bluebonnet Trail, McKinney TX 75071",roof,filed,,
+HCE-004,HP-100205,Lorraine Whitaker,2026-12-12,"1609 Cottonwood Ln, Plano TX 75023",siding,filed,,
+HCE-005,HP-100457,Thanh Nguyen,2026-12-12,"3321 Cedar Elm Ct, Richardson TX 75082",gutters,filed,,"Sent as The Nguyen Family, signed Thanh and Linh; both are on the policy"
+HCE-006,HP-100231,Derrick Mayfield,2026-12-12,"905 Pecan Hollow Dr, McKinney TX 75069",other,routed_to_review,existing_claim,"Phoned in Sat 12 Dec, already CLM-26-04102. Carport, so other"
+HCE-007,,Rebecca Thornton,2026-12-12,"2507 Mockingbird Ln, Denton TX 76209",siding,routed_to_review,missing_policy_number,No policy number in the email
+HCE-008,HP-100274,Bob Hartley,2026-12-12,"1122 Brookhaven Dr, Allen TX 75013",roof,filed,,Roof and gutters both mentioned; roof is the main damage
+HCE-009,HP-100338,Angela Rios,2026-12-12,"4416 Willow Bend Rd, Plano TX 75093",roof,routed_to_review,name_mismatch,HP-100338 is in Esteban and Lucia Rios's names; Angela is not on it. Skylight counts as roof
+HCE-010,HP-100512,Kevin Ashford,2026-12-12,"6218 Lakecrest Dr, Frisco TX 75036",roof,filed,,
+HCE-011,HP-100166,Michelle Brennan,2026-12-12,"819 Primrose Ln, McKinney TX 75071",windows,filed,,Writes for herself and husband Patrick; both are on the policy
+HCE-012,HP-100318,Harold Kessler,2026-12-12,"2840 Sunflower Dr, Plano TX 75074",roof,routed_to_review,name_mismatch,"Sent by tenant Jasmine Ortiz, who is not on owner Harold Kessler's policy"
+HCE-013,HP-100421,Anthony Marchetti,2026-12-12,"1435 Hackberry Dr, Denton TX 76210",gutters,filed,,Damaged house is Hackberry Dr; the PO box is for mail only
+HCE-014,HP-100093,Carla Jennings,2026-12-12,"5102 Shady Oak Ln, Richardson TX 75080",siding,routed_to_review,existing_claim,"Phoned in Sun 13 Dec, already CLM-26-04103"
+HCE-015,HP-100147,Raymond Choi,2026-12-12,"3009 Silver Maple Dr, Frisco TX 75033",roof,routed_to_review,existing_claim,Email says he already phoned it in; already CLM-26-04101
+HCE-016,HP-100536,Deborah Lyle,2026-12-12,"722 Bluestem Way, Allen TX 75013",roof,filed,,Roof and gutters both mentioned; roof is the main damage. Zip from the policy list
+HCE-017,HP-100288,Luis Ferreira,2026-12-12,"2316 Larkspur Dr, McKinney TX 75072",windows,filed,,Details are in the reply above the quoted auto-reply
+HCE-018,,Jerome Banks,2026-12-12,"6640 Ranch Gate Rd, Frisco TX 75035",other,routed_to_review,missing_policy_number,"No policy number in the email. Fence, so other"
+HCE-019,HP-100402,Stephanie Wu,2026-12-12,"4812 Briarwood Ln, Plano TX 75024",roof,filed,,Policy number is only in the subject line
+HCE-020,HP-100577,Diane Petrakis,2026-12-12,"1938 Twin Creeks Dr, Allen TX 75013",siding,filed,,Writes for herself and husband George; both are on the policy
+HCE-021,HP-100059,Omar Haddad,2026-12-12,"5214 Brookview Dr, Plano TX 75093",roof,filed,,Email says same address on file; address keyed from the policy list
+HCE-022,HP-100133,Tamara Coleman,2026-12-12,"3417 Shadow Creek Dr, McKinney TX 75070",windows,filed,,Zip from the policy list
+HCE-023,HP-100524,Daniel Whitfield,2026-12-12,"2105 Oak Meadow Dr, Richardson TX 75081",roof,filed,,AC unit fins also mentioned; roof is the main damage
+HCE-024,HP-100190,Brenda Sutherland,2026-12-12,"1270 Juniper Ct, Frisco TX 75033",gutters,filed,,
+HCE-025,HP-100363,Curtis Langford,2026-12-12,"5590 Hillcrest Rd, Denton TX 76208",siding,filed,,Address is only in the signature
+HCE-026,,Yolanda Brooks,2026-12-12,"917 Meadowlark Ln, Plano TX 75075",roof,routed_to_review,missing_policy_number,No policy number in the email
+HCE-027,HP-100445,Steven Rourke,2026-12-12,"3804 Elk Ridge Dr, Frisco TX 75034",windows,filed,,Some siding dents too; the email says the windows are the main damage
+HCE-028,HP-100299,Ana Lucia Vargas,2026-12-12,"2731 Rosewood Dr, Richardson TX 75080",gutters,filed,,
+HCE-029,HP-100081,Gregory Albright,2026-12-12,"1847 Kingsbridge Dr, McKinney TX 75070",roof,filed,,Garage door dents too; roof is the main damage
+HCE-030,HP-100553,Kristen Doyle,2026-12-12,"4029 Prairie View Dr, Denton TX 76226",roof,filed,,Roof and gutters both mentioned; roof is the main damage

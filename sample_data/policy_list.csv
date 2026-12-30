@@ -1,0 +1,601 @@
+policy_number,policyholder_name,co_insured_name,property_address,city,state,zip_code,policy_status,coverage_start_date,wind_hail_deductible
+HP-100001,Arthur Holmes,Sarah Holmes,9214 Greenville Ave,Frisco,TX,75033,active,2021-10-20,5000
+HP-100002,Andrew Sanchez,,2840 Fairway Dr,Plano,TX,75023,active,2017-02-15,2000
+HP-100003,Brandon Dixon,,8508 Independence Pkwy,McKinney,TX,75069,active,2016-08-27,2500
+HP-100004,Brian Castillo,Janet Castillo,845 Wind River Ln,Allen,TX,75002,active,2019-08-03,5000
+HP-100005,Richard Ellis,,1346 Quail Run Rd,Richardson,TX,75081,active,2015-04-26,1000
+HP-100006,Gerald Le,David Ford,4857 Redbud Ln,Plano,TX,75024,active,2016-05-30,1000
+HP-100007,Karen Ryan,Deborah Ryan,4235 Chisholm Trl,Plano,TX,75025,active,2026-05-24,5000
+HP-100008,Jacqueline Ward,Grace Ward,8165 Stacy Rd,Frisco,TX,75033,active,2019-07-23,5000
+HP-100009,Judith Gordon,,144 Independence Pkwy,Frisco,TX,75034,active,2020-06-06,1000
+HP-100010,Gary Alexander,,9534 Bur Oak Dr,Frisco,TX,75035,active,2017-12-02,2500
+HP-100011,Lauren Mason,Mei Mason,4276 Greenville Ave,Denton,TX,76210,active,2021-03-07,1500
+HP-100012,Jessica Nichols,,451 Riverbend Rd,Richardson,TX,75081,active,2021-03-04,1500
+HP-100013,Katherine Ferguson,,1527 Ashford Ct,Plano,TX,75074,active,2025-11-28,2000
+HP-100014,Jesse Grant,,2055 Timberline Dr,Plano,TX,75023,active,2018-10-28,1500
+HP-100015,Joshua Crawford,Julie Crawford,7877 Ridgecrest Dr,Plano,TX,75074,active,2016-08-29,1000
+HP-100016,Diane Stewart,Victoria Stewart,2906 Carroll Blvd,Allen,TX,75013,active,2015-10-26,2000
+HP-100017,Joe Cook,,8009 Main St,Frisco,TX,75036,active,2016-05-15,5000
+HP-100018,Kyle Elliott,,5424 Fairway Dr,Plano,TX,75023,active,2021-10-02,1500
+HP-100019,Vincent Williams,Kathleen Williams,951 Pecos Ln,Denton,TX,76205,active,2020-11-01,1500
+HP-100020,Mason Flores,,1146 Custer Rd,Plano,TX,75074,active,2016-04-20,2500
+HP-100021,Jesse Schmidt,,2605 Dove Creek Ln,Plano,TX,75025,active,2018-12-03,1000
+HP-100022,William Tran,,2871 Collins Blvd,McKinney,TX,75070,active,2023-09-19,2500
+HP-100023,Sean Nelson,Rachel Nelson,5417 Coyote Ridge Rd,Allen,TX,75002,active,2021-04-19,1000
+HP-100024,Ruth Johnson,,8584 Chisholm Trl,Denton,TX,76205,active,2017-12-20,2000
+HP-100025,Megan Zhou,,9105 Teel Pkwy,Plano,TX,75023,active,2022-07-02,1000
+HP-100026,Christopher Zhou,,8286 Teel Pkwy,Richardson,TX,75080,active,2024-05-19,2500
+HP-100027,Cheryl Sullivan,Eric Medina,316 Ridgecrest Dr,Allen,TX,75013,active,2015-01-01,2500
+HP-100028,Joan Gordon,Wei Gordon,2138 Copper Canyon Dr,Plano,TX,75025,active,2016-11-14,2500
+HP-100029,Alan Wagner,,4400 Wind River Ln,Allen,TX,75002,active,2015-01-20,5000
+HP-100030,Dylan Hall,,2879 Alma Dr,Frisco,TX,75035,active,2021-10-13,1000
+HP-100031,Diego Rodriguez,Joan Rodriguez,5406 Hedgcoxe Rd,Allen,TX,75013,active,2017-08-06,2500
+HP-100032,Donna Rice,,4687 Bethany Dr,Plano,TX,75023,active,2015-06-02,1000
+HP-100033,Justin Iyer,,502 Teasley Ln,McKinney,TX,75071,active,2015-12-11,2500
+HP-100034,Denise Davis,,4019 Willowwood St,Frisco,TX,75034,active,2018-12-31,1000
+HP-100035,Chidi Evans,Virginia Kelley,6285 Live Oak Ct,Allen,TX,75013,active,2017-02-06,1500
+HP-100036,Theresa Rodriguez,Grace Rodriguez,190 Crape Myrtle Dr,Allen,TX,75013,active,2017-11-28,1000
+HP-100037,Abigail Powell,,9176 Watters Rd,Plano,TX,75074,active,2016-08-03,1000
+HP-100038,Gregory Simpson,Eric Simpson,2953 Teel Pkwy,McKinney,TX,75070,active,2022-09-16,1000
+HP-100039,Michelle Lindqvist,,3331 Pin Oak Dr,Allen,TX,75002,active,2018-06-29,2500
+HP-100040,Sophia Burns,,5548 Glenhaven Dr,Plano,TX,75023,active,2019-12-16,1000
+HP-100041,Jose Dunn,Stephanie Dunn,5891 Fairway Dr,McKinney,TX,75071,active,2019-11-15,1500
+HP-100042,Justin Green,Theresa Scott,1667 Ryan Rd,Allen,TX,75013,active,2016-06-07,2500
+HP-100043,Douglas Henderson,,2276 Glenhaven Dr,Denton,TX,76201,active,2026-02-24,1500
+HP-100044,Mark Evans,,4807 Collins Blvd,Frisco,TX,75035,active,2025-04-13,1500
+HP-100045,Matthew Thompson,,9013 Hickory St,McKinney,TX,75069,active,2024-02-08,2000
+HP-100046,Nicholas Hudson,,4064 Fairway Dr,Richardson,TX,75082,active,2019-07-13,2000
+HP-100047,Maria Delgado,Luis Delgado,2214 Bluebonnet Trail,McKinney,TX,75071,active,2018-04-30,2500
+HP-100048,Alexander Powell,,9451 Hillcrest Ave,Allen,TX,75002,active,2025-07-20,1000
+HP-100049,Natalie Wells,,2130 Collins Blvd,Plano,TX,75023,active,2015-05-06,2000
+HP-100050,Sara Castillo,Christine Castillo,688 Exchange Pkwy,McKinney,TX,75070,active,2026-04-08,1000
+HP-100051,Noah Salazar,,475 Independence Pkwy,McKinney,TX,75071,active,2019-08-16,1000
+HP-100052,Janet Hunter,,4198 Custer Rd,Richardson,TX,75082,active,2020-03-28,2500
+HP-100053,Cynthia Barnes,Deepa Barnes,954 Warren Pkwy,Frisco,TX,75034,active,2016-06-21,1500
+HP-100054,Chidi Sullivan,,1263 Pin Oak Dr,Allen,TX,75013,active,2018-09-03,2000
+HP-100055,Larry Le,Kimberly Le,1304 Hidden Cove Ct,Frisco,TX,75035,active,2016-10-30,2000
+HP-100056,Aiko Scott,,4287 Hedgcoxe Rd,Frisco,TX,75034,active,2016-01-21,1000
+HP-100057,Mateo Crawford,Robert Crawford,2824 Collin McKinney Pkwy,Frisco,TX,75035,active,2022-10-10,1000
+HP-100058,Sean Smith,,4790 Renner Rd,Frisco,TX,75034,active,2022-07-30,2000
+HP-100059,Omar Haddad,,5214 Brookview Dr,Plano,TX,75093,active,2021-08-03,2500
+HP-100060,Kelly Campbell,,1613 Hedgcoxe Rd,Frisco,TX,75033,active,2019-03-30,1000
+HP-100061,Paul Hargrove,Donna Hargrove,135 Wexford Ln,Plano,TX,75025,active,2016-01-01,2500
+HP-100062,Nancy Ortiz,,9131 Greenville Ave,Denton,TX,76205,active,2019-11-05,1000
+HP-100063,Kelly Wagner,,5131 Ashford Ct,Denton,TX,76205,active,2021-11-06,5000
+HP-100064,Timothy West,,2678 Glenhaven Dr,McKinney,TX,75070,active,2017-03-23,1500
+HP-100065,Janice Parker,,5220 Renner Rd,Allen,TX,75013,active,2026-02-20,2500
+HP-100066,Heather Johnston,,7448 Watters Rd,Plano,TX,75074,active,2022-09-30,1500
+HP-100067,Angela Cooper,,6176 Hedgcoxe Rd,Plano,TX,75025,active,2019-08-31,1000
+HP-100068,Timothy Scott,,234 Belt Line Rd,Denton,TX,76201,active,2015-07-21,5000
+HP-100069,Jonathan Burns,,3820 Wind River Ln,Frisco,TX,75036,active,2020-10-16,1000
+HP-100070,Ryan Martinez,Timothy Martinez,5905 Lake Forest Dr,McKinney,TX,75071,active,2022-05-02,1000
+HP-100071,Diane Adams,Rachel Adams,6609 Live Oak Ct,Richardson,TX,75082,active,2019-12-31,1500
+HP-100072,Emma Jackson,Susan Jackson,5370 Fairway Dr,Denton,TX,76210,active,2015-06-18,1500
+HP-100073,Lucia Gonzales,Janice Gonzales,999 Prestonwood Dr,Denton,TX,76201,active,2024-06-20,1000
+HP-100074,Mary Iyer,Thomas Iyer,8004 Hillcrest Ave,Plano,TX,75024,active,2024-05-10,5000
+HP-100075,Elizabeth Henderson,Alan Gutierrez,583 Red River Ct,Plano,TX,75023,active,2017-06-08,1000
+HP-100076,Leila Flores,,6835 Collins Blvd,McKinney,TX,75069,active,2024-06-16,1500
+HP-100077,Christopher Robertson,,2363 Lone Star Dr,Plano,TX,75024,active,2016-12-09,1500
+HP-100078,Deborah Arnold,Justin Arnold,2718 Teel Pkwy,Plano,TX,75023,active,2021-10-03,2000
+HP-100079,Mary Richards,,9408 Oakmont Dr,Denton,TX,76210,active,2020-03-18,2000
+HP-100080,Carolyn Meyer,Charlotte Reynolds,1133 Spring Creek Pkwy,Plano,TX,75024,active,2023-11-20,1500
+HP-100081,Gregory Albright,,1847 Kingsbridge Dr,McKinney,TX,75070,active,2020-11-20,1000
+HP-100082,Amanda Tran,Jean Ramos,3945 Spring Valley Rd,Plano,TX,75025,active,2021-05-05,1500
+HP-100083,Ann Pierce,,4264 Prestonwood Dr,Allen,TX,75002,active,2024-01-18,2000
+HP-100084,Lucia Foster,,4059 Collins Blvd,Frisco,TX,75035,active,2017-10-07,2000
+HP-100085,Russell Chavez,,3531 Willowwood St,Denton,TX,76205,active,2025-08-08,2000
+HP-100086,Shirley Torres,,4802 Mustang Trl,Frisco,TX,75033,active,2024-12-16,1000
+HP-100087,Grace Brown,,7664 Exchange Pkwy,Plano,TX,75024,active,2015-03-24,2500
+HP-100088,James Stone,,4376 Fox Hollow Dr,Plano,TX,75023,active,2015-01-31,5000
+HP-100089,Sean Miller,,9356 Riverbend Rd,Plano,TX,75074,active,2019-04-16,1000
+HP-100090,Theresa Howard,,2577 Pecos Ln,Allen,TX,75013,active,2024-10-05,1000
+HP-100091,Jesse Elliott,,3645 Main St,Plano,TX,75023,active,2022-10-31,2500
+HP-100092,Lawrence Mensah,,2470 Magnolia Ct,Denton,TX,76205,active,2019-08-01,2000
+HP-100093,Carla Jennings,,5102 Shady Oak Ln,Richardson,TX,75080,active,2018-11-21,1000
+HP-100094,Jack Young,,1680 Coyote Ridge Rd,Denton,TX,76210,active,2022-12-02,1500
+HP-100095,Jennifer Lopez,,9144 Crape Myrtle Dr,McKinney,TX,75071,active,2025-03-13,1500
+HP-100096,Nicholas Crawford,,8666 Collin McKinney Pkwy,Plano,TX,75023,active,2015-02-01,1000
+HP-100097,Ashley Rose,Shirley Rose,8503 Crape Myrtle Dr,Allen,TX,75013,active,2025-03-05,1000
+HP-100098,Louis Hunt,Douglas Hunt,2762 Prairie Rose Ln,Frisco,TX,75033,active,2020-09-24,1000
+HP-100099,Christine Banerjee,Donna Banerjee,7506 Legacy Dr,Allen,TX,75013,active,2020-08-20,2000
+HP-100100,Sharon Gray,Ruth Ray,9495 Riverbend Rd,Frisco,TX,75033,active,2020-05-19,1000
+HP-100101,Dylan Okafor,,8164 Alma Dr,Denton,TX,76201,active,2024-03-30,5000
+HP-100102,Amanda Butler,,8810 Lone Star Dr,Plano,TX,75025,active,2024-04-14,2500
+HP-100103,Terry Gonzales,,2935 Campbell Rd,Frisco,TX,75033,active,2023-11-06,1000
+HP-100104,Austin Carter,Terry Carter,1268 Spring Valley Rd,McKinney,TX,75069,active,2024-10-02,1000
+HP-100105,Elijah Crawford,Timothy Tucker,2334 Whitestone Ln,Denton,TX,76205,active,2025-05-13,1500
+HP-100106,Alexander Sandoval,Deepa Sandoval,9755 Preston Meadow Dr,Plano,TX,75024,active,2019-11-22,1000
+HP-100107,Charles Hunter,,5085 Coit Rd,Frisco,TX,75033,active,2017-09-24,1500
+HP-100108,Danielle Cruz,Megan Cruz,8160 Eldorado Pkwy,Denton,TX,76201,active,2020-05-21,1000
+HP-100109,Stephanie Taylor,,5812 Legacy Dr,Allen,TX,75002,active,2015-05-07,2000
+HP-100110,Emily Carpenter,Mark Lawrence,1562 Kingswood Dr,Plano,TX,75023,active,2016-09-18,1000
+HP-100111,Susan Wood,,3912 Prestonwood Dr,Denton,TX,76210,active,2020-04-11,2000
+HP-100112,Gary Lindqvist,,418 Ridgeview Dr,Allen,TX,75002,active,2017-06-03,2000
+HP-100113,Jacqueline Hart,,2170 Prestonwood Dr,Allen,TX,75013,active,2018-08-28,2000
+HP-100114,Chidi Robertson,,5373 Carroll Blvd,Allen,TX,75013,active,2020-10-24,1000
+HP-100115,Christian Kennedy,,3698 Eldorado Pkwy,Allen,TX,75002,active,2015-11-10,1500
+HP-100116,Helen Simpson,,5652 Brazos Dr,Denton,TX,76205,active,2020-01-25,1000
+HP-100117,Jae Meyer,Timothy Grant,9392 Belt Line Rd,Plano,TX,75074,active,2022-12-05,1000
+HP-100118,Shirley Lewis,James Lewis,748 Eldorado Pkwy,McKinney,TX,75069,active,2016-05-26,1500
+HP-100119,Douglas Stone,,583 Ashford Ct,Allen,TX,75002,active,2021-12-30,1000
+HP-100120,Gregory Crawford,,1792 Stonebridge Dr,Allen,TX,75013,active,2020-11-30,1500
+HP-100121,Michelle Turner,,5711 Willowwood St,Denton,TX,76205,active,2017-10-01,1500
+HP-100122,Jerry Johnson,Arthur Marshall,8095 Teel Pkwy,Richardson,TX,75082,active,2016-10-14,1500
+HP-100123,Katherine Dunn,,9529 Oak St,McKinney,TX,75071,active,2018-10-10,2000
+HP-100124,Walter Cruz,,177 Trinity Mills Rd,Frisco,TX,75036,active,2015-11-25,1000
+HP-100125,Douglas James,,5095 Hedgcoxe Rd,Frisco,TX,75034,active,2018-05-20,1500
+HP-100126,Chen Snyder,Minh Snyder,5854 Legacy Dr,McKinney,TX,75069,active,2021-06-19,2000
+HP-100127,Elijah Henry,,3893 Hidden Cove Ct,McKinney,TX,75069,active,2023-11-11,2000
+HP-100128,Alan Thornton,Rebecca Thornton,2507 Mockingbird Ln,Denton,TX,76209,active,2021-07-01,5000
+HP-100129,Anna Vasquez,Ethan Vasquez,5953 Ryan Rd,McKinney,TX,75071,active,2019-09-08,1000
+HP-100130,Grace Simpson,,8813 Oak St,Frisco,TX,75036,active,2022-12-04,1000
+HP-100131,Ryan Watson,,4662 Magnolia Ct,Frisco,TX,75035,active,2018-07-03,5000
+HP-100132,Jose Patterson,Terry Patterson,9182 Rolater Rd,Frisco,TX,75033,active,2015-01-09,2500
+HP-100133,Tamara Coleman,,3417 Shadow Creek Dr,McKinney,TX,75070,active,2020-10-11,2000
+HP-100134,Lin Banerjee,Arjun Banerjee,2784 Ashford Ct,Frisco,TX,75035,active,2018-07-13,2000
+HP-100135,Karen Jenkins,,8292 Watters Rd,Denton,TX,76201,active,2021-05-23,1000
+HP-100136,Jordan Johnston,,3832 Quail Run Rd,Frisco,TX,75036,active,2022-09-04,1000
+HP-100137,Mateo Hernandez,,1854 Parker Rd,Denton,TX,76201,active,2023-08-13,1500
+HP-100138,Louis Palmer,,4005 Brazos Dr,Denton,TX,76210,active,2015-05-09,1500
+HP-100139,Julie Morales,,9164 Quail Run Rd,Plano,TX,75074,active,2020-06-06,1000
+HP-100140,Chidi Wright,,6913 Warren Pkwy,Plano,TX,75074,active,2026-05-31,2500
+HP-100141,Bryan Gomez,,5847 Mustang Trl,Allen,TX,75002,active,2024-07-27,2000
+HP-100142,Jesse Garza,Roger Fisher,8101 Hillcrest Ave,Allen,TX,75013,active,2020-08-14,1000
+HP-100143,Anna Rivera,Ryan Rivera,174 Red River Ct,Frisco,TX,75034,active,2017-11-04,2000
+HP-100144,Jean Collins,Maria Berry,1365 Trinity Mills Rd,Plano,TX,75023,active,2022-10-17,1500
+HP-100145,Lucia Butler,Joshua Butler,1940 Willowwood St,Plano,TX,75025,active,2015-07-27,1500
+HP-100146,Roger Kim,Chen Kim,1382 Saddle Club Rd,Frisco,TX,75034,active,2021-11-12,1500
+HP-100147,Raymond Choi,,3009 Silver Maple Dr,Frisco,TX,75033,active,2023-09-08,5000
+HP-100148,Amy Myers,,6230 Preston Meadow Dr,Frisco,TX,75033,active,2019-07-10,2500
+HP-100149,Peter Hicks,,3907 Stillwater Dr,Frisco,TX,75034,active,2018-06-25,2000
+HP-100150,Andrew Ross,,1291 Preston Meadow Dr,Plano,TX,75074,active,2022-02-02,2500
+HP-100151,Larry Knight,Vincent Knight,9168 Hillcrest Ave,Frisco,TX,75036,active,2018-01-09,1500
+HP-100152,Catherine Evans,Elijah Evans,7917 Hickory St,Plano,TX,75025,active,2017-05-01,1500
+HP-100153,Olivia Parker,,1395 Hedgcoxe Rd,Frisco,TX,75033,active,2017-08-31,1000
+HP-100154,Gerald Davis,Michael Davis,365 Lone Star Dr,Plano,TX,75024,active,2016-05-23,2000
+HP-100155,Anthony Ward,Ravi Ward,9387 Spring Creek Pkwy,Allen,TX,75013,active,2016-09-26,1500
+HP-100156,Benjamin Robertson,Nathan Owens,4748 Fox Hollow Dr,Frisco,TX,75033,active,2024-03-30,1000
+HP-100157,Peter Haddad,,7219 Pecos Ln,Plano,TX,75023,active,2015-08-03,1500
+HP-100158,Alan Mason,,5687 Teel Pkwy,Allen,TX,75013,active,2026-02-15,1500
+HP-100159,Sanjay Hudson,Jerry Lane,5197 Lone Star Dr,Plano,TX,75074,active,2016-10-18,1500
+HP-100160,Doris Armstrong,,7417 Legacy Dr,Frisco,TX,75034,active,2015-10-29,1000
+HP-100161,Lucia Tran,Wayne Tran,699 Riverbend Rd,Plano,TX,75025,active,2020-06-10,5000
+HP-100162,Nathan Ferguson,,9060 Fairway Dr,McKinney,TX,75070,active,2023-12-06,1000
+HP-100163,Yasmin Munoz,,6370 Pin Oak Dr,Allen,TX,75002,active,2024-06-08,1500
+HP-100164,Melissa Richards,,9282 Hardin Blvd,Plano,TX,75074,active,2023-09-30,2000
+HP-100165,Christopher Howard,,5960 Eldorado Pkwy,Frisco,TX,75035,active,2017-07-05,2000
+HP-100166,Michelle Brennan,Patrick Brennan,819 Primrose Ln,McKinney,TX,75071,active,2022-06-20,2000
+HP-100167,Dennis Adeyemi,Frances Adeyemi,109 Copper Canyon Dr,Plano,TX,75024,active,2022-11-12,5000
+HP-100168,Jose Spencer,,2545 Independence Pkwy,Plano,TX,75024,active,2025-10-16,1500
+HP-100169,Alan Foster,Brenda Foster,1194 Campbell Rd,Allen,TX,75002,active,2025-08-23,2500
+HP-100170,Elijah Cox,Jack Cox,6025 Carroll Blvd,McKinney,TX,75069,active,2016-02-04,1000
+HP-100171,Wayne Peterson,Joan Peterson,7492 Belt Line Rd,Allen,TX,75002,active,2025-05-01,2000
+HP-100172,Jae Grant,Jean Grant,421 Campbell Rd,McKinney,TX,75071,active,2026-04-18,1000
+HP-100173,Nicole West,Jacob West,2159 Ashford Ct,Denton,TX,76201,active,2020-10-11,1000
+HP-100174,Wayne Foster,Melissa Foster,5456 Legacy Dr,Frisco,TX,75035,active,2024-03-17,1000
+HP-100175,John Rivera,Sanjay Rivera,5138 Kingswood Dr,Allen,TX,75002,active,2023-12-08,1500
+HP-100176,George Spencer,,1586 Stacy Rd,Frisco,TX,75036,active,2018-10-18,1000
+HP-100177,Ethan Campbell,Lisa Campbell,842 Live Oak Ct,Allen,TX,75013,active,2021-06-17,2000
+HP-100178,Christine Shaw,,1129 Crape Myrtle Dr,Denton,TX,76201,active,2018-07-20,1500
+HP-100179,Diana Richards,,3615 Wind River Ln,McKinney,TX,75071,active,2021-11-05,1000
+HP-100180,Dennis Freeman,,215 Teasley Ln,Frisco,TX,75033,active,2024-02-11,2500
+HP-100181,Jean Johnston,,5421 Whitestone Ln,Frisco,TX,75036,active,2017-05-25,2000
+HP-100182,Ryan Medina,,9592 Shadowbrook Ln,McKinney,TX,75069,active,2018-10-13,1500
+HP-100183,Douglas Vasquez,Nathan Vasquez,1292 Warren Pkwy,Allen,TX,75002,active,2023-04-12,2000
+HP-100184,Maria Delgado,,1651 Collin McKinney Pkwy,McKinney,TX,75070,active,2016-09-30,2500
+HP-100185,Alice Parker,,6490 Trinity Mills Rd,Richardson,TX,75081,active,2019-09-01,1500
+HP-100186,Alan Gonzalez,,7349 Fairway Dr,McKinney,TX,75069,active,2024-11-21,2000
+HP-100187,Jeremy Tucker,Hiroshi Tucker,1873 Redbud Ln,Allen,TX,75002,active,2025-03-20,1000
+HP-100188,Abigail Brooks,Aaron Brooks,2370 Fox Hollow Dr,Frisco,TX,75035,active,2023-03-04,1000
+HP-100189,Gary Choi,,9785 Collin McKinney Pkwy,Plano,TX,75023,active,2023-10-27,2000
+HP-100190,Brenda Sutherland,,1270 Juniper Ct,Frisco,TX,75033,active,2023-01-23,2500
+HP-100191,Kelly Sandoval,,5950 Redbud Ln,Frisco,TX,75035,active,2015-09-28,2500
+HP-100192,Julie Harrison,,3518 Prestonwood Dr,McKinney,TX,75070,active,2022-09-11,2500
+HP-100193,Charlotte Morris,Jacob Morris,9161 Hardin Blvd,Allen,TX,75002,active,2022-12-17,5000
+HP-100194,Rachel Soto,,3702 Redbud Ln,Frisco,TX,75035,active,2023-03-30,5000
+HP-100195,Linda Russell,,8121 Warren Pkwy,Denton,TX,76205,active,2023-01-21,1000
+HP-100196,Shirley Gardner,Carl Gardner,6151 Stillwater Dr,Richardson,TX,75080,active,2023-05-22,2000
+HP-100197,Camila Turner,,7977 Stacy Rd,Denton,TX,76210,active,2021-05-08,2500
+HP-100198,Dylan Arnold,,9239 Mustang Trl,Allen,TX,75002,active,2019-03-12,5000
+HP-100199,Randy Patel,,7305 Saddle Club Rd,McKinney,TX,75070,active,2025-05-10,5000
+HP-100200,Peter Gibson,,3431 Bell Ave,Frisco,TX,75034,active,2022-01-20,1500
+HP-100201,Dennis Matthews,Karen Matthews,9385 Saddle Club Rd,Richardson,TX,75081,active,2016-02-03,2000
+HP-100202,Alice Murphy,,2796 Lake Forest Dr,Plano,TX,75023,active,2023-03-03,1000
+HP-100203,Roy Lindqvist,Sean Lindqvist,5026 Campbell Rd,Richardson,TX,75081,active,2019-06-22,1000
+HP-100204,Michelle Silva,Timothy Silva,4334 Riverbend Rd,Richardson,TX,75080,active,2018-12-22,5000
+HP-100205,Lorraine Whitaker,,1609 Cottonwood Ln,Plano,TX,75023,active,2015-12-04,2000
+HP-100206,Isabella Dixon,Jordan Dixon,6745 Coit Rd,Denton,TX,76205,active,2017-01-24,1000
+HP-100207,Frank Adeyemi,,5704 Independence Pkwy,Frisco,TX,75036,active,2023-07-02,1000
+HP-100208,Denise Gomez,Walter Gomez,4858 Saddle Club Rd,Frisco,TX,75036,active,2025-08-24,1000
+HP-100209,Randy Bailey,,1802 Independence Pkwy,Allen,TX,75013,active,2023-06-18,1000
+HP-100210,Wei Morris,Alexander Morris,5221 Parker Rd,Frisco,TX,75033,active,2015-07-15,1500
+HP-100211,Hiroshi Hoffman,Ruth Walker,9325 Hillcrest Ave,Plano,TX,75023,active,2025-09-14,1500
+HP-100212,Camila Dunn,,304 Virginia Pkwy,Frisco,TX,75033,active,2016-12-18,1000
+HP-100213,Noah Fisher,,449 Rolater Rd,Plano,TX,75023,active,2018-08-06,2000
+HP-100214,Patricia Huang,Jose Sanchez,1117 Stillwater Dr,Plano,TX,75023,active,2022-08-08,2500
+HP-100215,Yuki Nakamura,,77 Hollow Creek Way,Allen,TX,75002,active,2024-09-25,1000
+HP-100216,David Patel,,5006 Cimarron Trl,McKinney,TX,75070,active,2015-09-27,1000
+HP-100217,Stephanie Harris,,2885 Glenhaven Dr,Plano,TX,75023,active,2020-06-12,1500
+HP-100218,Jeffrey Daniels,,3219 Magnolia Ct,Richardson,TX,75082,active,2024-07-17,5000
+HP-100219,Melissa Riley,,4128 Carroll Blvd,Frisco,TX,75035,active,2023-05-11,2000
+HP-100220,Russell Baker,,8171 Lone Star Dr,Richardson,TX,75081,active,2018-04-15,1000
+HP-100221,Abigail Holmes,,3319 Lindsay St,McKinney,TX,75071,active,2019-09-17,2500
+HP-100222,Lisa Morales,Raymond Morales,5452 Custer Rd,Frisco,TX,75033,active,2024-03-24,2000
+HP-100223,Charlotte Shaw,Wayne Shaw,599 Lebanon Rd,Allen,TX,75002,active,2016-06-25,1000
+HP-100224,Karen Gutierrez,,7804 Dove Creek Ln,Frisco,TX,75034,active,2016-11-16,2000
+HP-100225,Jordan Gardner,,2775 Hickory St,Frisco,TX,75033,active,2023-03-30,1000
+HP-100226,Omar Nakashima,Anna Nakashima,5602 Trinity Mills Rd,Allen,TX,75002,active,2022-08-15,1000
+HP-100227,Shirley Alvarez,Virginia Stevens,2152 Indian Paintbrush Dr,Frisco,TX,75036,active,2016-06-02,5000
+HP-100228,John Williams,,6233 Exchange Pkwy,Plano,TX,75074,active,2017-12-30,2000
+HP-100229,Jacqueline Hawkins,Yasmin Hawkins,4492 Custer Rd,Allen,TX,75002,active,2021-07-17,1500
+HP-100230,Philip Ramos,,6437 Pecos Ln,Frisco,TX,75034,active,2015-04-25,1000
+HP-100231,Derrick Mayfield,,905 Pecan Hollow Dr,McKinney,TX,75069,active,2017-03-24,2000
+HP-100232,Joseph Silva,,4439 Chisholm Trl,Frisco,TX,75036,active,2017-11-16,1500
+HP-100233,Jerome Banks,,6640 Ranch Gate Rd,Frisco,TX,75035,active,2018-12-22,2000
+HP-100234,Jacob Ruiz,David Jones,8514 Stacy Rd,Allen,TX,75013,active,2022-10-26,5000
+HP-100235,Mary Gray,,1455 Oak St,McKinney,TX,75069,active,2015-01-04,1000
+HP-100236,Karen Richards,Ann Richards,3534 Main St,Plano,TX,75025,active,2018-09-25,2000
+HP-100237,Zachary Aguilar,,7518 Hedgcoxe Rd,Plano,TX,75074,active,2024-03-05,1000
+HP-100238,Lauren Carpenter,,2106 Fox Hollow Dr,Allen,TX,75002,active,2021-06-06,1000
+HP-100239,Amanda Banerjee,Scott Banerjee,5453 Bell Ave,Allen,TX,75002,active,2021-06-12,1000
+HP-100240,Arthur Gordon,Jack Gordon,600 Main St,Plano,TX,75024,active,2021-04-19,2000
+HP-100241,Janet Hart,,4611 Dove Creek Ln,Frisco,TX,75034,active,2017-10-03,1500
+HP-100242,Ashley Gray,,4649 Legacy Dr,Allen,TX,75002,active,2021-11-30,1000
+HP-100243,Alice Riley,,9871 Collins Blvd,Richardson,TX,75081,active,2024-04-13,1000
+HP-100244,Christopher Santos,,2407 Alma Dr,Frisco,TX,75033,active,2016-04-23,1000
+HP-100245,Abigail Hunter,,8120 Kingswood Dr,Plano,TX,75025,active,2018-04-05,1000
+HP-100246,Justin Wright,,8013 Mustang Trl,McKinney,TX,75071,active,2018-07-08,1000
+HP-100247,Mason Allen,Victoria Allen,4198 Stonebridge Dr,Frisco,TX,75033,active,2015-06-22,2000
+HP-100248,Natalie Campbell,,413 Teel Pkwy,Plano,TX,75074,active,2019-10-07,1500
+HP-100249,Julie Weaver,,8826 Stillwater Dr,Frisco,TX,75033,active,2016-10-31,1000
+HP-100250,Donald Jones,,335 Redbud Ln,Denton,TX,76210,active,2022-09-29,2000
+HP-100251,Donna Reyes,,5950 Wind River Ln,Frisco,TX,75036,active,2016-01-07,2000
+HP-100252,Timothy Martin,,1273 Trinity Mills Rd,Plano,TX,75074,active,2018-01-06,2000
+HP-100253,Lauren Harrison,,999 Kingswood Dr,Allen,TX,75013,active,2021-09-01,1500
+HP-100254,Alice Andrews,Russell Andrews,6195 Willowwood St,Frisco,TX,75034,active,2021-10-05,1500
+HP-100255,David Walker,,5734 Post Oak Dr,Allen,TX,75002,active,2023-07-16,1500
+HP-100256,Stephen Jones,,8187 Kingswood Dr,Richardson,TX,75080,active,2019-11-08,1000
+HP-100257,Alan Fox,,8200 Saddle Club Rd,Denton,TX,76205,active,2026-05-10,2500
+HP-100258,Timothy Jimenez,,1857 Cimarron Trl,Allen,TX,75013,active,2016-03-03,2500
+HP-100259,Mark Berry,,7561 Chisholm Trl,Plano,TX,75074,active,2020-10-01,5000
+HP-100260,Hannah Peters,,2719 Greenville Ave,Frisco,TX,75033,active,2023-01-31,2000
+HP-100261,Julia Rice,Brian Rice,3547 Stonebridge Dr,Richardson,TX,75080,active,2020-04-18,1500
+HP-100262,Natalie Hunt,,4983 Dove Creek Ln,Frisco,TX,75033,active,2015-07-22,2000
+HP-100263,William Tran,,9843 Indian Paintbrush Dr,Richardson,TX,75081,active,2022-02-28,1000
+HP-100264,Jessica Griffin,,4011 Mustang Trl,Frisco,TX,75036,active,2020-02-01,2500
+HP-100265,Harold Myers,,503 Willowwood St,Frisco,TX,75034,active,2022-06-10,2000
+HP-100266,Anna Santos,,8529 Warren Pkwy,Allen,TX,75002,active,2021-02-25,1500
+HP-100267,Theresa Flores,,8670 Alma Dr,Frisco,TX,75033,active,2017-06-01,1500
+HP-100268,Sara Woods,,7493 Collin McKinney Pkwy,Denton,TX,76205,active,2024-05-26,2000
+HP-100269,Helen Scott,,2488 Fairway Dr,Frisco,TX,75035,active,2019-03-04,2000
+HP-100270,Camila Hernandez,Michelle Hernandez,9819 Coyote Ridge Rd,Allen,TX,75013,active,2022-12-23,1500
+HP-100271,Brian Carter,,8854 Stillwater Dr,Plano,TX,75025,active,2018-02-08,2500
+HP-100272,Sophia Sandoval,Brandon Sandoval,8735 Hardin Blvd,Frisco,TX,75035,active,2023-10-17,2000
+HP-100273,Kathleen Simpson,,641 Glenhaven Dr,McKinney,TX,75071,active,2016-01-22,2000
+HP-100274,Bob Hartley,,1122 Brookhaven Dr,Allen,TX,75013,active,2018-04-06,2000
+HP-100275,Samuel Simpson,Huong Knight,972 Fairway Dr,Richardson,TX,75081,active,2021-06-15,1000
+HP-100276,Tariq Russell,,7902 Lindsay St,Frisco,TX,75033,active,2015-03-26,2000
+HP-100277,Christian Davis,,2664 Custer Rd,Plano,TX,75025,active,2022-06-14,1000
+HP-100278,Diego Stone,Richard Stone,1460 Fairway Dr,Plano,TX,75023,active,2025-02-12,1500
+HP-100279,Eugene Moreno,,332 Teel Pkwy,Allen,TX,75013,active,2024-01-17,2000
+HP-100280,Bruce Stephens,,4436 Lake Forest Dr,Plano,TX,75024,active,2026-06-21,1500
+HP-100281,Zachary Cole,Ryan Cole,4936 Teasley Ln,Plano,TX,75023,active,2021-01-01,2000
+HP-100282,Andrew Robinson,,961 Arapaho Rd,Allen,TX,75013,active,2025-06-20,1500
+HP-100283,Arjun Clark,,5935 Pin Oak Dr,Denton,TX,76205,active,2026-06-28,1000
+HP-100284,Alexander Hunt,Camila Hunt,7312 Oak St,Plano,TX,75023,active,2026-05-22,1000
+HP-100285,Jean Evans,,2905 Custer Rd,Plano,TX,75024,active,2025-11-01,2000
+HP-100286,Stephen Ortiz,,8906 Copper Canyon Dr,Denton,TX,76205,active,2022-09-21,2000
+HP-100287,Frank Mendoza,,1450 Independence Pkwy,Denton,TX,76205,active,2018-09-12,2500
+HP-100288,Luis Ferreira,,2316 Larkspur Dr,McKinney,TX,75072,active,2018-11-21,2000
+HP-100289,Victoria Hunter,,3427 Custer Rd,Denton,TX,76210,active,2018-03-26,1500
+HP-100290,Gary Mendez,Jennifer Mendez,6078 Hickory St,Allen,TX,75002,active,2023-05-06,5000
+HP-100291,Natalie Silva,,510 Eldorado Pkwy,Allen,TX,75002,active,2020-10-03,2000
+HP-100292,Christina Bennett,,1294 Oakmont Dr,Frisco,TX,75036,active,2023-01-11,2000
+HP-100293,Joshua Stone,,3322 Spring Valley Rd,Allen,TX,75013,active,2019-07-14,1500
+HP-100294,Emily Powell,Hiroshi Powell,2545 Quail Run Rd,Frisco,TX,75035,active,2025-04-12,1000
+HP-100295,Patricia Webb,Lin Webb,3943 Legacy Dr,Richardson,TX,75082,active,2023-08-23,1000
+HP-100296,Isabella Reynolds,Madison Reynolds,9580 Alma Dr,Denton,TX,76205,active,2024-10-29,1500
+HP-100297,Jason Evans,,9496 Hidden Cove Ct,Plano,TX,75074,active,2016-10-18,5000
+HP-100298,Donna Nguyen,,4815 Dove Creek Ln,Richardson,TX,75081,active,2022-06-03,5000
+HP-100299,Ana Lucia Vargas,,2731 Rosewood Dr,Richardson,TX,75080,active,2017-02-21,2500
+HP-100300,Robert Lee,Jesse Lee,6313 Oakmont Dr,Denton,TX,76205,active,2019-06-09,1000
+HP-100301,Nathan Hicks,,1645 Copper Canyon Dr,Plano,TX,75025,active,2020-10-13,1500
+HP-100302,Austin Hill,Amy Hill,8217 Warren Pkwy,Plano,TX,75025,active,2024-02-16,5000
+HP-100303,Julie Roberts,Juan Roberts,6485 Magnolia Ct,Denton,TX,76210,active,2021-01-27,1000
+HP-100304,Lisa Rivera,,5648 Lebanon Rd,Denton,TX,76210,active,2015-02-03,2500
+HP-100305,Henry Evans,Karen Evans,2712 Hardin Blvd,Plano,TX,75024,active,2015-12-03,1500
+HP-100306,Martha Fox,,8748 Fox Hollow Dr,Plano,TX,75074,active,2021-03-05,2000
+HP-100307,Sarah Schmidt,Andrew Schmidt,3234 Parker Rd,Frisco,TX,75034,active,2021-05-29,2000
+HP-100308,Amy Gomez,Mei Gomez,3604 Quail Run Rd,Frisco,TX,75035,active,2025-05-03,1000
+HP-100309,Jennifer Mason,,7112 Lindsay St,Denton,TX,76201,active,2022-05-03,1500
+HP-100310,Jean Hill,Theresa Hill,1706 Hidden Cove Ct,Frisco,TX,75033,active,2018-05-29,2000
+HP-100311,Eric Kelly,,3316 Bur Oak Dr,McKinney,TX,75069,active,2019-07-25,1500
+HP-100312,Isabella Taylor,Harold Duncan,9161 Main St,Denton,TX,76201,active,2019-07-09,1000
+HP-100313,Lawrence Nguyen,,4876 Coyote Ridge Rd,Plano,TX,75023,active,2026-01-11,1000
+HP-100314,Jennifer Porter,,1395 Greenville Ave,Plano,TX,75074,active,2024-09-05,2000
+HP-100315,Austin Henderson,,279 Magnolia Ct,Frisco,TX,75036,active,2015-08-25,1500
+HP-100316,Diane Ryan,,8885 Sundance Ct,McKinney,TX,75070,active,2019-10-04,2500
+HP-100317,Dylan King,Arjun King,7239 Independence Pkwy,Richardson,TX,75080,active,2022-05-19,2000
+HP-100318,Harold Kessler,,2840 Sunflower Dr,Plano,TX,75074,active,2023-04-24,2000
+HP-100319,Jose Lane,Katherine Lane,2950 Lebanon Rd,Richardson,TX,75081,active,2018-03-25,1500
+HP-100320,Richard Boyd,Tyler Boyd,4949 Shadowbrook Ln,Allen,TX,75002,active,2023-01-23,2500
+HP-100321,Harold Adeyemi,Susan Adeyemi,2542 Indian Paintbrush Dr,Denton,TX,76210,active,2023-11-08,1000
+HP-100322,Frances Black,Gerald Nichols,3420 Rolater Rd,Frisco,TX,75035,active,2018-05-02,2500
+HP-100323,Peter Stewart,Bruce Stewart,3377 Exchange Pkwy,Plano,TX,75025,active,2024-07-03,5000
+HP-100324,Wei Hart,Maria Hart,7601 Hedgcoxe Rd,Frisco,TX,75035,active,2026-02-01,1000
+HP-100325,Sanjay Gomez,Karen Gomez,6227 Live Oak Ct,Denton,TX,76201,active,2023-06-11,1000
+HP-100326,Noah Chavez,David Chavez,4420 Cimarron Trl,Plano,TX,75024,active,2020-06-15,1000
+HP-100327,Helen James,,4581 Virginia Pkwy,Richardson,TX,75082,active,2018-12-23,1000
+HP-100328,Brenda Boyd,Richard Boyd,3589 Timberline Dr,Frisco,TX,75033,active,2016-09-04,1000
+HP-100329,Sean Thomas,Judith Thomas,1115 Coyote Ridge Rd,Allen,TX,75002,active,2021-08-25,2000
+HP-100330,Ronald Hunter,,755 Hillcrest Ave,Plano,TX,75074,active,2025-02-27,1500
+HP-100331,Eugene Williams,Stephanie Williams,6029 Pecos Ln,Frisco,TX,75035,active,2022-06-11,2000
+HP-100332,Dennis Roberts,,3993 Custer Rd,Allen,TX,75013,active,2021-01-18,1000
+HP-100333,Sandra Le,Richard Le,7417 Willowwood St,Allen,TX,75013,active,2025-01-12,1000
+HP-100334,Sharon Dunn,,705 Spring Valley Rd,Frisco,TX,75033,active,2019-05-14,1000
+HP-100335,Ethan Arnold,Charles Arnold,9860 Kingswood Dr,Frisco,TX,75034,active,2024-01-24,1000
+HP-100336,Aiko Willis,Jordan Rice,2631 Fairway Dr,Allen,TX,75002,active,2017-06-14,2000
+HP-100337,Mateo Tucker,Rebecca Tucker,8575 Warren Pkwy,Allen,TX,75013,active,2017-11-10,5000
+HP-100338,Esteban Rios,Lucia Rios,4416 Willow Bend Rd,Plano,TX,75093,active,2023-03-07,2000
+HP-100339,Yasmin Stone,,9343 Riverbend Rd,Plano,TX,75025,active,2023-08-31,2000
+HP-100340,John Wright,Louis Wright,8201 Pecos Ln,Frisco,TX,75034,active,2017-10-16,2000
+HP-100341,Sean Wright,Diane Wright,7381 Ashford Ct,Denton,TX,76205,active,2019-06-14,1000
+HP-100342,Ravi Mendoza,,6612 Independence Pkwy,Plano,TX,75024,active,2015-05-02,1000
+HP-100343,Kenneth Boyd,Vincent Boyd,7033 Saddle Club Rd,Frisco,TX,75034,active,2017-01-27,1000
+HP-100344,Jessica Dixon,Kenneth Jordan,1890 Timberline Dr,Denton,TX,76205,active,2018-09-19,1500
+HP-100345,Sanjay Romero,,8803 Teel Pkwy,Plano,TX,75024,active,2017-10-02,1000
+HP-100346,Debra Alvarez,,3622 Trinity Mills Rd,Denton,TX,76201,active,2026-04-27,2000
+HP-100347,Michelle Ray,Tyler Ray,2996 Kingswood Dr,Plano,TX,75024,active,2022-01-14,1500
+HP-100348,Sarah Warren,,1640 Timberline Dr,Allen,TX,75013,active,2019-03-08,2500
+HP-100349,Christina West,,4506 Fox Hollow Dr,Frisco,TX,75033,active,2021-06-03,2000
+HP-100350,Brian Castillo,,1245 Live Oak Ct,Richardson,TX,75080,active,2023-09-20,5000
+HP-100351,Jeremy Olson,Bryan Olson,4023 Virginia Pkwy,Richardson,TX,75082,active,2024-11-20,1500
+HP-100352,Julie Willis,,3647 Riverbend Rd,Denton,TX,76210,active,2024-01-31,2000
+HP-100353,Nathan Crawford,Jeffrey Crawford,4785 Teel Pkwy,Denton,TX,76201,active,2021-08-14,2500
+HP-100354,Arjun Rose,,1617 Ryan Rd,Denton,TX,76210,active,2016-06-09,5000
+HP-100355,Harold Lewis,Mark Lewis,3175 Willowwood St,Allen,TX,75013,active,2015-01-06,2000
+HP-100356,Soo Romero,Natalie Romero,8119 Coit Rd,McKinney,TX,75070,active,2021-10-09,1500
+HP-100357,David Cook,Rebecca Cook,9433 Virginia Pkwy,Allen,TX,75013,active,2024-11-20,1500
+HP-100358,Jae Robertson,Martha Robertson,3143 Oakmont Dr,Frisco,TX,75035,active,2026-02-24,2500
+HP-100359,Patricia Castillo,Katherine Aguilar,8706 Exchange Pkwy,Plano,TX,75074,active,2024-10-22,2000
+HP-100360,Carl James,Kelly James,5082 Alma Dr,Plano,TX,75024,active,2017-05-23,2000
+HP-100361,Larry Miller,,2266 Bethany Dr,Allen,TX,75002,active,2020-12-28,1500
+HP-100362,Roger Riley,Samuel Riley,8652 Carroll Blvd,Frisco,TX,75036,active,2019-08-14,1500
+HP-100363,Curtis Langford,,5590 Hillcrest Rd,Denton,TX,76208,active,2016-04-20,1000
+HP-100364,Rebecca Fisher,Ryan Fisher,5428 Teasley Ln,Frisco,TX,75036,active,2015-06-15,5000
+HP-100365,Austin Patel,Ethan Patel,4726 Collins Blvd,Frisco,TX,75036,active,2019-07-11,2500
+HP-100366,Susan Jordan,,5245 Riverbend Rd,Denton,TX,76205,active,2026-03-31,2000
+HP-100367,Richard Henderson,,990 Alma Dr,Denton,TX,76205,active,2017-11-30,1000
+HP-100368,Danielle Jones,,8411 Alma Dr,Plano,TX,75074,active,2023-06-25,2500
+HP-100369,Jacqueline Dunn,,8395 Alma Dr,Frisco,TX,75033,active,2020-06-06,2000
+HP-100370,Aiko Kennedy,Sharon Kennedy,1194 Trinity Mills Rd,Denton,TX,76210,active,2026-05-03,1500
+HP-100371,Sara Rice,Ravi Rice,8250 Renner Rd,Denton,TX,76201,active,2017-08-06,2500
+HP-100372,Brittany Pham,,3759 Lebanon Rd,Richardson,TX,75082,active,2018-11-11,2500
+HP-100373,Sean Ferguson,,1484 Ashford Ct,Frisco,TX,75034,active,2020-08-20,1500
+HP-100374,Roger Ramos,Sanjay Ramos,4795 Magnolia Ct,Denton,TX,76210,active,2023-09-13,2000
+HP-100375,Grace Johnston,,852 Shadowbrook Ln,McKinney,TX,75070,active,2021-01-22,2500
+HP-100376,Camila Morales,,1321 Carroll Blvd,Denton,TX,76210,active,2024-05-05,1000
+HP-100377,Harold Wells,James Wells,2436 Stacy Rd,Frisco,TX,75035,active,2019-06-21,2500
+HP-100378,Heather Lewis,,1021 Whitestone Ln,Allen,TX,75002,active,2018-07-23,1500
+HP-100379,Kathryn Thompson,,7311 Teasley Ln,McKinney,TX,75069,active,2019-04-02,1500
+HP-100380,Ethan Palmer,,4404 Arapaho Rd,McKinney,TX,75070,active,2017-08-16,2500
+HP-100381,Carolyn Coleman,,6088 Stonebridge Dr,Denton,TX,76210,active,2023-08-21,2000
+HP-100382,Mateo Cruz,,8172 Trinity Mills Rd,Denton,TX,76205,active,2023-10-19,1000
+HP-100383,Melissa Hart,,7582 Hidden Cove Ct,Allen,TX,75002,active,2018-07-20,2500
+HP-100384,Mateo Morgan,Jeffrey Morgan,5749 Legacy Dr,Allen,TX,75013,active,2024-06-12,1500
+HP-100385,Brenda Mendez,,4769 Collin McKinney Pkwy,Frisco,TX,75034,active,2021-05-22,1500
+HP-100386,Wayne Turner,Kathleen Herrera,1650 Fairway Dr,Allen,TX,75002,active,2024-02-14,2000
+HP-100387,Peter Johnson,,6253 Virginia Pkwy,Denton,TX,76201,active,2026-01-20,2000
+HP-100388,Janet Russell,,8636 Exchange Pkwy,Frisco,TX,75036,active,2025-08-26,2000
+HP-100389,Sandra Pruitt,Wade Pruitt,7730 Stonebrook Pkwy,Frisco,TX,75034,active,2019-12-01,1000
+HP-100390,Janice Martin,,4157 Saddle Club Rd,Allen,TX,75013,active,2018-06-19,1500
+HP-100391,Stephen Ross,Andrew Alexander,3130 Riverbend Rd,Denton,TX,76205,active,2026-06-15,1000
+HP-100392,Charlotte Gordon,,5750 Renner Rd,Allen,TX,75002,active,2018-02-18,1000
+HP-100393,Sharon Cook,Harold Cook,2285 Coyote Ridge Rd,Plano,TX,75074,active,2018-02-15,2000
+HP-100394,Minh Lopez,Jacqueline Lopez,6854 Hillcrest Ave,McKinney,TX,75071,active,2023-04-25,1000
+HP-100395,Kenneth Palmer,,228 Ashford Ct,Allen,TX,75013,active,2023-03-12,1000
+HP-100396,Emma Wood,,8656 Magnolia Ct,Frisco,TX,75035,active,2020-12-25,5000
+HP-100397,Samantha Watson,,5585 Mustang Trl,Allen,TX,75002,active,2024-07-06,2000
+HP-100398,Michelle Herrera,Christian Murray,7960 Warren Pkwy,Allen,TX,75013,active,2022-09-15,1000
+HP-100399,Sarah Pham,,4275 Coit Rd,Frisco,TX,75035,active,2024-12-22,2000
+HP-100400,James Garza,Amy Garza,677 Red River Ct,Denton,TX,76210,active,2017-07-10,1500
+HP-100401,Gloria Tran,Roger Tran,962 Collins Blvd,Plano,TX,75074,active,2019-03-09,1000
+HP-100402,Stephanie Wu,,4812 Briarwood Ln,Plano,TX,75024,active,2017-05-16,1000
+HP-100403,Vincent Crawford,Brandon Crawford,7843 Stacy Rd,Denton,TX,76201,active,2017-07-15,1000
+HP-100404,Amanda Haddad,,5153 Ashford Ct,Allen,TX,75002,active,2017-03-27,1000
+HP-100405,Stephanie Dunn,,2702 Hickory St,McKinney,TX,75070,active,2020-12-25,2000
+HP-100406,Maria Delgado,Lin Reyes,9247 Stillwater Dr,McKinney,TX,75071,active,2016-12-02,1000
+HP-100407,Robert Moore,,807 Teel Pkwy,Richardson,TX,75081,active,2017-01-13,1500
+HP-100408,Susan Thomas,,6959 Greenville Ave,Richardson,TX,75080,active,2018-12-07,1500
+HP-100409,Gabriel Munoz,Frank Munoz,1722 Watters Rd,Allen,TX,75013,active,2020-01-15,1000
+HP-100410,Sanjay Davis,Kenneth Davis,8826 Kingswood Dr,Richardson,TX,75081,active,2025-10-16,2500
+HP-100411,Sandra Willis,,7773 Watters Rd,Frisco,TX,75036,active,2019-01-16,1000
+HP-100412,Henry King,,152 Legacy Dr,Allen,TX,75002,active,2025-03-18,1500
+HP-100413,Judy Hernandez,,4793 Quail Run Rd,Richardson,TX,75080,active,2022-07-30,1000
+HP-100414,Edward Alvarez,,1235 Coit Rd,McKinney,TX,75070,active,2018-02-19,1000
+HP-100415,Ravi Vargas,,3767 Hardin Blvd,Plano,TX,75025,active,2019-05-07,2000
+HP-100416,Bryan Davis,Martha Davis,6004 Coyote Ridge Rd,McKinney,TX,75071,active,2023-04-04,2500
+HP-100417,Betty Jimenez,Michael Jimenez,1084 Collin McKinney Pkwy,Frisco,TX,75033,active,2015-03-30,1500
+HP-100418,Karen Arnold,Andrea Arnold,917 Magnolia Ct,Denton,TX,76210,active,2025-02-23,1500
+HP-100419,Andrew McDonald,,6500 Brazos Dr,Richardson,TX,75081,active,2022-06-13,1500
+HP-100420,Barbara Hill,,2455 Hedgcoxe Rd,McKinney,TX,75069,active,2025-06-22,2000
+HP-100421,Anthony Marchetti,,1435 Hackberry Dr,Denton,TX,76210,active,2019-04-09,5000
+HP-100422,Sarah Sullivan,,7354 Post Oak Dr,Richardson,TX,75080,active,2026-05-10,1000
+HP-100423,Deepa Bailey,John Bailey,6728 Bell Ave,Allen,TX,75002,active,2016-03-21,1500
+HP-100424,Andrew Vasquez,,2399 Fairway Dr,Richardson,TX,75081,active,2018-04-20,2000
+HP-100425,Sophia Alvarez,Deepa Alvarez,7140 Dove Creek Ln,Plano,TX,75074,active,2019-07-23,2000
+HP-100426,Virginia Bailey,,4099 Mustang Trl,Plano,TX,75024,active,2017-02-21,2000
+HP-100427,Joshua Nelson,,1802 Stillwater Dr,Allen,TX,75002,active,2018-10-17,1500
+HP-100428,John Henderson,Jerry Henderson,4791 Legacy Dr,Plano,TX,75023,active,2024-10-05,2500
+HP-100429,Kenneth McDonald,Matthew McDonald,5185 Shadowbrook Ln,Plano,TX,75074,active,2021-08-29,1000
+HP-100430,Doris Bell,,7553 Cimarron Trl,McKinney,TX,75070,active,2025-04-11,1000
+HP-100431,Donald Gonzales,,9420 Stillwater Dr,Denton,TX,76210,active,2022-07-29,2000
+HP-100432,Frank Pierce,,7911 Chisholm Trl,Richardson,TX,75080,active,2021-05-09,1000
+HP-100433,Jonathan Kim,Catherine Kim,4645 Collin McKinney Pkwy,Richardson,TX,75080,active,2021-09-05,2000
+HP-100434,Linda Brooks,,9242 Ridgecrest Dr,McKinney,TX,75070,active,2015-08-07,1000
+HP-100435,Elizabeth Ruiz,,1312 Eldorado Pkwy,Plano,TX,75025,active,2026-06-25,2500
+HP-100436,Melissa Peterson,,7537 Quail Run Rd,McKinney,TX,75071,active,2022-08-13,1000
+HP-100437,Stephanie Reyes,,1907 Saddle Club Rd,Richardson,TX,75080,active,2017-07-09,1000
+HP-100438,Amanda Moore,,3776 Wind River Ln,Plano,TX,75025,active,2022-05-25,1000
+HP-100439,Carol Silva,Anthony Knight,8096 Trinity Mills Rd,Allen,TX,75013,active,2019-12-31,2500
+HP-100440,Lucia Sanchez,,8096 Whitestone Ln,Denton,TX,76210,active,2022-07-23,1000
+HP-100441,Larry Schmidt,Beverly Schmidt,4660 Ryan Rd,Plano,TX,75025,active,2017-08-31,1500
+HP-100442,Tyler Clark,Hannah Clark,9779 Hickory St,Richardson,TX,75082,active,2015-08-15,2000
+HP-100443,Alan White,,4535 Ridgecrest Dr,Allen,TX,75002,active,2020-08-09,1500
+HP-100444,Russell Marshall,Jessica Marshall,9375 Independence Pkwy,Denton,TX,76210,active,2018-07-31,2000
+HP-100445,Steven Rourke,,3804 Elk Ridge Dr,Frisco,TX,75034,active,2016-05-13,1500
+HP-100446,Samuel Le,,7621 Bethany Dr,Frisco,TX,75036,active,2021-07-11,2000
+HP-100447,Samuel Whitfield,,312 Bluebell Ave,Denton,TX,76201,active,2021-12-12,2500
+HP-100448,Marilyn Thompson,Ann Thompson,8754 Live Oak Ct,Allen,TX,75013,active,2021-04-12,2500
+HP-100449,Patrick Gray,,9217 Stillwater Dr,Allen,TX,75002,active,2023-12-25,1000
+HP-100450,Terry Hill,,7119 Timberline Dr,Richardson,TX,75080,active,2025-03-10,1500
+HP-100451,Marilyn Alexander,,9784 Post Oak Dr,Plano,TX,75024,active,2018-12-06,2000
+HP-100452,Anthony Washington,,3444 Ashford Ct,Allen,TX,75013,active,2018-11-03,2500
+HP-100453,George Moore,,5195 Renner Rd,Plano,TX,75074,active,2022-12-28,2000
+HP-100454,Jonathan Pierce,Randy Pierce,4993 Mustang Trl,Richardson,TX,75080,active,2025-04-07,2000
+HP-100455,Amanda Ford,Emily Ford,8409 Wind River Ln,Denton,TX,76201,active,2021-11-01,2500
+HP-100456,Judy Vargas,,4926 Main St,McKinney,TX,75071,active,2017-06-24,2000
+HP-100457,Thanh Nguyen,Linh Nguyen,3321 Cedar Elm Ct,Richardson,TX,75082,active,2023-09-07,1000
+HP-100458,Carolyn Adams,,4044 Main St,McKinney,TX,75070,active,2020-02-09,1000
+HP-100459,Ralph Ramirez,,5008 Copper Canyon Dr,Frisco,TX,75035,active,2018-09-15,1000
+HP-100460,Michael Johnson,Christine Johnson,8669 Trinity Mills Rd,Frisco,TX,75035,active,2024-05-01,1000
+HP-100461,Logan Wells,,7144 Eldorado Pkwy,Plano,TX,75024,active,2021-01-21,2500
+HP-100462,Sophia Rose,,2174 Live Oak Ct,Frisco,TX,75035,active,2017-05-10,2000
+HP-100463,Chen Armstrong,,5742 Glenhaven Dr,McKinney,TX,75071,active,2023-01-21,1000
+HP-100464,Julia Hernandez,Huong Hernandez,1819 Stacy Rd,Plano,TX,75024,active,2020-08-21,2000
+HP-100465,Frank Brooks,,9652 Renner Rd,Denton,TX,76205,active,2017-06-16,1000
+HP-100466,Rachel Brown,Cynthia Brown,315 Live Oak Ct,Frisco,TX,75034,active,2022-12-01,1000
+HP-100467,Kwabena Okafor,Deborah Okafor,8989 Coyote Ridge Rd,Plano,TX,75025,active,2020-05-24,1000
+HP-100468,Samantha Myers,Jason Myers,2752 Collins Blvd,McKinney,TX,75071,active,2018-02-24,1500
+HP-100469,Minh Peters,Joe Diaz,6209 Custer Rd,Allen,TX,75013,active,2021-12-27,1500
+HP-100470,Raymond Lindqvist,Anna Lindqvist,9652 Crape Myrtle Dr,Plano,TX,75023,active,2023-11-01,1000
+HP-100471,Yolanda Brooks,,917 Meadowlark Ln,Plano,TX,75075,active,2024-01-25,5000
+HP-100472,Camila Nguyen,,9685 Legacy Dr,Plano,TX,75074,active,2017-08-13,1500
+HP-100473,Timothy Tucker,Stephen Tucker,7224 Alma Dr,Denton,TX,76210,active,2019-03-12,5000
+HP-100474,Charles Hart,,8765 Parker Rd,Plano,TX,75074,active,2020-07-23,1000
+HP-100475,Matthew Bell,,6929 Trinity Mills Rd,Denton,TX,76205,active,2026-01-25,1000
+HP-100476,Shirley Andrews,,5822 Lone Star Dr,Allen,TX,75002,active,2019-12-06,5000
+HP-100477,Megan Riley,Soo Riley,6334 Sundance Ct,Denton,TX,76201,active,2017-03-04,1500
+HP-100478,Jack West,Pamela Herrera,7175 Teel Pkwy,Allen,TX,75013,active,2020-06-09,2500
+HP-100479,Madison Riley,Camila Riley,4290 Alma Dr,Plano,TX,75024,active,2021-11-29,1500
+HP-100480,Christopher Gonzales,Cheryl Gonzales,1560 Stacy Rd,Plano,TX,75025,active,2016-02-20,2000
+HP-100481,Kenneth Torres,Carolyn James,1072 Wind River Ln,Plano,TX,75074,active,2020-01-01,2000
+HP-100482,George Murray,,4394 Watters Rd,Plano,TX,75024,active,2023-07-23,1000
+HP-100483,Charles Kennedy,,6713 Willowwood St,Plano,TX,75025,active,2016-02-11,1000
+HP-100484,Vincent Stephens,Jose Stephens,2895 Kingswood Dr,Allen,TX,75002,active,2023-05-27,2000
+HP-100485,Leila Cox,Sarah Ferguson,7099 Hickory St,Frisco,TX,75033,active,2016-02-14,1000
+HP-100486,Randy Vasquez,Brenda Vasquez,2436 Sundance Ct,Plano,TX,75074,active,2024-09-22,1500
+HP-100487,Grace Pham,Minh Pham,7703 Ridgecrest Dr,Frisco,TX,75033,active,2019-09-23,1000
+HP-100488,Julie Wagner,,1689 Pin Oak Dr,Frisco,TX,75035,active,2020-07-19,5000
+HP-100489,Jonathan Nguyen,,6599 Hidden Cove Ct,Richardson,TX,75081,active,2020-09-25,5000
+HP-100490,Donald Hunter,Christine Bailey,440 Dove Creek Ln,Richardson,TX,75080,active,2016-09-16,2000
+HP-100491,Lisa Iyer,Joshua Harrison,640 Hidden Cove Ct,Richardson,TX,75080,active,2019-05-28,2000
+HP-100492,Emily Gray,Kyle Gray,8269 Legacy Dr,Plano,TX,75074,active,2015-06-13,1500
+HP-100493,Michelle Jimenez,Olivia Jimenez,5861 Whitestone Ln,Plano,TX,75074,active,2025-01-08,2500
+HP-100494,Gloria Palmer,Frank Palmer,8676 Carroll Blvd,Denton,TX,76201,active,2017-01-16,1000
+HP-100495,Katherine Coleman,Jennifer Coleman,9033 Indian Paintbrush Dr,Denton,TX,76205,active,2025-03-10,1500
+HP-100496,Ifeoma Jones,Virginia Taylor,5856 Oakmont Dr,Allen,TX,75013,active,2023-01-27,1000
+HP-100497,Laura Fox,Scott Gomez,494 Arapaho Rd,Frisco,TX,75034,active,2021-01-21,2000
+HP-100498,Jason Ramirez,Cheryl Ramirez,7749 Teasley Ln,Richardson,TX,75080,active,2021-08-10,2000
+HP-100499,Elizabeth Medina,Jacob Medina,6208 Parker Rd,Plano,TX,75074,active,2023-07-11,1500
+HP-100500,Olivia Palmer,,5608 Arapaho Rd,Allen,TX,75002,active,2025-04-19,5000
+HP-100501,Jesse Hicks,,1941 Warren Pkwy,Frisco,TX,75034,active,2018-01-28,1000
+HP-100502,Jacob Gonzalez,,7673 Preston Meadow Dr,Allen,TX,75002,active,2025-10-20,2000
+HP-100503,Teresa Pena,Gregory Pena,6261 Chisholm Trl,Allen,TX,75002,active,2023-08-01,1500
+HP-100504,Jessica Lewis,,5971 Stillwater Dr,Frisco,TX,75035,active,2022-01-07,1000
+HP-100505,Jonathan Carter,Doris Carter,2440 Eldorado Pkwy,Plano,TX,75024,active,2015-11-11,1500
+HP-100506,Jordan Kim,Debra Kim,7446 Live Oak Ct,Allen,TX,75002,active,2017-04-01,1000
+HP-100507,Danielle Payne,Andrea Payne,461 Magnolia Ct,Denton,TX,76210,active,2018-06-23,1000
+HP-100508,Lucia Palmer,,1680 Virginia Pkwy,Allen,TX,75013,active,2015-05-11,1000
+HP-100509,Thomas Hill,Evelyn Hill,4123 Willowwood St,Denton,TX,76205,active,2016-06-14,1500
+HP-100510,Ravi Boyd,,8584 Parker Rd,Plano,TX,75074,active,2018-01-10,5000
+HP-100511,Jessica Morgan,,1555 Saddle Club Rd,Frisco,TX,75036,active,2017-02-25,2000
+HP-100512,Kevin Ashford,,6218 Lakecrest Dr,Frisco,TX,75036,active,2018-05-11,1000
+HP-100513,Christine Knight,Brandon Knight,474 Oak St,Denton,TX,76201,active,2022-11-22,2500
+HP-100514,Nicole Mendez,,6708 Ryan Rd,Frisco,TX,75036,active,2020-06-23,2000
+HP-100515,Benjamin Nichols,Amanda Nichols,3389 Warren Pkwy,Richardson,TX,75080,active,2016-03-03,5000
+HP-100516,Roy Reynolds,,2560 Greenville Ave,Richardson,TX,75081,active,2024-01-23,2000
+HP-100517,Christopher Garcia,,3188 Timberline Dr,McKinney,TX,75071,active,2016-05-15,1500
+HP-100518,Andrea Warren,,1979 Campbell Rd,Frisco,TX,75035,active,2023-09-30,1000
+HP-100519,William Tran,Maria Tran,2002 Hillcrest Ave,Frisco,TX,75034,active,2019-11-30,1500
+HP-100520,Nathan Anderson,Barbara Ferguson,3906 Kingswood Dr,Plano,TX,75024,active,2024-09-05,5000
+HP-100521,Thomas Lane,,6851 Wind River Ln,Allen,TX,75013,active,2019-06-23,2500
+HP-100522,Heather Peters,,5685 Rolater Rd,Allen,TX,75013,active,2025-07-14,2000
+HP-100523,Catherine Payne,Amanda Payne,8409 Mustang Trl,Allen,TX,75013,active,2021-07-04,5000
+HP-100524,Daniel Whitfield,,2105 Oak Meadow Dr,Richardson,TX,75081,active,2019-02-06,1500
+HP-100525,Lawrence Knight,Zachary Knight,9501 Timberline Dr,Denton,TX,76205,active,2021-12-07,1000
+HP-100526,Samantha Cook,,1944 Hardin Blvd,Allen,TX,75013,active,2018-07-28,1000
+HP-100527,Mateo Mendez,,7199 Fox Hollow Dr,Allen,TX,75002,active,2023-04-29,1000
+HP-100528,Minh Mensah,Victoria Mensah,4173 Whitestone Ln,Richardson,TX,75082,active,2016-04-08,1000
+HP-100529,Teresa Martin,,8630 Collin McKinney Pkwy,Richardson,TX,75081,active,2020-02-19,1000
+HP-100530,Victoria Hart,,8043 Renner Rd,Richardson,TX,75081,active,2018-05-15,1000
+HP-100531,Arthur Choi,James Arnold,2752 Lindsay St,Richardson,TX,75081,active,2023-12-13,2000
+HP-100532,Nicole Abboud,,2157 Magnolia Ct,Plano,TX,75024,active,2024-01-10,1000
+HP-100533,Kwame Osei,Abena Osei,1809 Foxtail Cir,McKinney,TX,75069,active,2017-08-07,1500
+HP-100534,Edward Cooper,Pamela Cooper,3175 Cimarron Trl,Plano,TX,75025,active,2024-10-05,1000
+HP-100535,Jason Sandoval,Priya Sandoval,2369 Arapaho Rd,McKinney,TX,75069,active,2023-02-21,2500
+HP-100536,Deborah Lyle,,722 Bluestem Way,Allen,TX,75013,active,2016-02-24,2000
+HP-100537,Michelle Scott,Patricia Wilson,7414 Oak St,Plano,TX,75024,active,2021-05-07,5000
+HP-100538,Kwabena Hudson,Ann Hudson,7822 Arapaho Rd,Plano,TX,75024,active,2022-04-13,1000
+HP-100539,Jordan Soto,Abigail Soto,2620 Pin Oak Dr,Frisco,TX,75035,active,2020-07-20,1000
+HP-100540,Deborah Snyder,Christopher Snyder,7415 Ashford Ct,Allen,TX,75002,active,2025-09-04,1000
+HP-100541,Jae Sanchez,Danielle Sanchez,9428 Rolater Rd,Plano,TX,75074,active,2022-11-13,1500
+HP-100542,Jose Sanders,Lawrence Sanders,1313 Stonebridge Dr,Denton,TX,76205,active,2022-09-29,2000
+HP-100543,Alexander Ellis,Christopher Ellis,5586 Bur Oak Dr,Allen,TX,75013,active,2022-01-23,1000
+HP-100544,Jacqueline Wallace,Madison Wallace,2694 Mustang Trl,Denton,TX,76210,active,2016-03-13,1500
+HP-100545,Martha Long,Soo Ford,6628 Trinity Mills Rd,Allen,TX,75013,active,2015-12-24,2500
+HP-100546,Jason Allen,Kathryn Choi,7020 Parker Rd,Richardson,TX,75081,active,2017-03-15,2500
+HP-100547,Melissa Young,,6952 Hillcrest Ave,Allen,TX,75013,active,2017-06-06,1000
+HP-100548,Kelly Flores,Ravi Wells,3187 Ridgecrest Dr,McKinney,TX,75070,active,2016-02-23,1500
+HP-100549,Hiroshi Daniels,,4172 Oak St,Allen,TX,75013,active,2025-04-11,1000
+HP-100550,Judith Mills,,5374 Hidden Cove Ct,Allen,TX,75002,active,2024-06-05,1000
+HP-100551,Carol Carter,Dylan Carter,6437 Ridgecrest Dr,Plano,TX,75024,active,2018-02-11,1000
+HP-100552,Deborah Carpenter,Amy Carpenter,9232 Ridgecrest Dr,Denton,TX,76205,active,2020-03-10,2500
+HP-100553,Kristen Doyle,,4029 Prairie View Dr,Denton,TX,76226,active,2021-10-24,1000
+HP-100554,Jennifer Boyd,,8033 Dove Creek Ln,Allen,TX,75013,active,2019-08-29,2500
+HP-100555,Tyler Moreno,Justin Moreno,861 Post Oak Dr,Plano,TX,75023,active,2025-06-04,2500
+HP-100556,Billy Gray,Harold Gray,8212 Red River Ct,Frisco,TX,75034,active,2017-03-03,5000
+HP-100557,Catherine Sandoval,Billy Sandoval,1296 Magnolia Ct,Plano,TX,75024,active,2015-07-23,2000
+HP-100558,Jeremy Herrera,Robert Herrera,9477 Pecos Ln,Richardson,TX,75081,active,2020-12-27,5000
+HP-100559,Susan Scott,,7367 Stacy Rd,Plano,TX,75025,active,2020-04-22,1000
+HP-100560,Matthew Wagner,,2702 Collin McKinney Pkwy,Allen,TX,75013,active,2025-11-29,1000
+HP-100561,Omar Nguyen,Kyle Nguyen,1118 Hidden Cove Ct,Plano,TX,75074,active,2024-11-28,1000
+HP-100562,Mei West,,3236 Teel Pkwy,McKinney,TX,75070,active,2015-11-12,1000
+HP-100563,Sanjay Weaver,Lawrence Weaver,1072 Shadowbrook Ln,Plano,TX,75074,active,2025-05-14,2000
+HP-100564,Nancy Cox,Frances Cox,9452 Mustang Trl,McKinney,TX,75069,active,2019-11-06,2000
+HP-100565,Cynthia Gonzales,,1105 Lone Star Dr,Frisco,TX,75036,active,2023-12-20,1500
+HP-100566,Ashley Hernandez,,7142 Belt Line Rd,Richardson,TX,75082,active,2019-02-28,1000
+HP-100567,Kenneth Shaw,Wayne Haddad,7207 Dove Creek Ln,Plano,TX,75074,active,2018-08-07,1500
+HP-100568,Linda Santos,,5202 Cimarron Trl,Allen,TX,75013,active,2016-02-24,1000
+HP-100569,Jae Knight,,3685 Warren Pkwy,Richardson,TX,75081,active,2021-04-30,1000
+HP-100570,James Green,,4926 Live Oak Ct,Frisco,TX,75036,active,2017-03-08,5000
+HP-100571,Theresa Baker,Debra Baker,629 Hardin Blvd,Frisco,TX,75034,active,2015-03-31,1500
+HP-100572,Alan Thomas,,6014 Spring Creek Pkwy,Denton,TX,76210,active,2024-06-06,1500
+HP-100573,Patricia Vasquez,,9787 Lebanon Rd,Allen,TX,75002,active,2015-10-06,1500
+HP-100574,Carol Porter,Joyce Porter,2649 Oak St,Allen,TX,75013,active,2019-03-25,2000
+HP-100575,Jennifer Smith,,3680 Indian Paintbrush Dr,Allen,TX,75002,active,2026-05-16,1500
+HP-100576,Larry Lindqvist,,5769 Collins Blvd,Frisco,TX,75034,active,2023-03-21,2000
+HP-100577,George Petrakis,Diane Petrakis,1938 Twin Creeks Dr,Allen,TX,75013,active,2015-01-27,1000
+HP-100578,Diego Le,,654 Copper Canyon Dr,Denton,TX,76205,active,2020-03-03,2500
+HP-100579,Jonathan Ryan,,1700 Brazos Dr,Plano,TX,75023,active,2019-10-28,2000
+HP-100580,Mark Alvarez,,3043 Lindsay St,McKinney,TX,75070,active,2020-04-21,2000
+HP-100581,Mason Green,Gabriel Green,6831 Riverbend Rd,Allen,TX,75013,active,2025-02-13,1000
+HP-100582,Omar Guzman,,2007 Coit Rd,Frisco,TX,75035,active,2021-06-18,2000
+HP-100583,Brittany Phillips,Nicholas Phillips,2964 Dove Creek Ln,Frisco,TX,75035,active,2022-10-27,1000
+HP-100584,Nicole Allen,Grace Allen,906 Chisholm Trl,Allen,TX,75013,active,2019-04-13,1500
+HP-100585,Ethan Brown,Madison Brown,7918 Arapaho Rd,Allen,TX,75002,active,2019-08-02,1500
+HP-100586,Evelyn Mason,,8219 Riverbend Rd,McKinney,TX,75069,active,2015-02-05,1500
+HP-100587,Ralph Choi,,5150 Fairway Dr,McKinney,TX,75069,active,2022-08-19,1500
+HP-100588,Brian Castillo,,826 Brazos Dr,Plano,TX,75024,active,2021-07-18,1500
+HP-100589,Matthew Parker,,3271 Spring Creek Pkwy,Plano,TX,75025,active,2016-07-17,1500
+HP-100590,Judith Cruz,,3872 Lake Forest Dr,Frisco,TX,75036,active,2019-09-21,2000
+HP-100591,Leila Garza,,5399 Riverbend Rd,Denton,TX,76205,active,2023-02-06,1000
+HP-100592,Christopher Gomez,,4805 Teasley Ln,Allen,TX,75002,active,2015-02-04,2500
+HP-100593,Teresa Vasquez,,4128 Hardin Blvd,McKinney,TX,75071,active,2025-10-30,1000
+HP-100594,Sanjay Arnold,,7517 Trinity Mills Rd,Allen,TX,75013,active,2015-09-26,1000
+HP-100595,Mason Kim,,3116 Live Oak Ct,McKinney,TX,75070,active,2019-09-16,1000
+HP-100596,Amy Jones,Matthew Jones,1159 Carroll Blvd,Allen,TX,75002,active,2018-07-23,2500
+HP-100597,Harold Abboud,Philip Abboud,6127 Preston Meadow Dr,Plano,TX,75024,active,2022-06-11,1000
+HP-100598,Janice Kelley,Danielle Kelley,5496 Lake Forest Dr,Frisco,TX,75033,active,2024-01-03,2000
+HP-100599,Judith Morales,,6454 Bell Ave,Frisco,TX,75035,active,2022-02-21,2000
+HP-100600,Christian Marshall,,2798 Redbud Ln,Denton,TX,76210,active,2019-09-28,2000
