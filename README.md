@@ -199,15 +199,13 @@ email only says when the customer phoned, so it could not be matched as `already
 
 ## Approval
 
-**Status: approved for the adjusted sample on the local portal only.** The owner approved it on 28 December 2026, before
-the real run, as recorded in `output/2026-12-28_150727/approval.json`. Real customer claims are **not approved**, and
-need every open row below done first.
+**Status: approved for the sample data on the local portal only.** The owner approved the adjusted sample on 28 December
+2026 and the original sample on 29 December, each before its real run, as recorded in that run's `approval.json`. Real
+customer claims are **not approved**, and need every open row below done first.
 
 | Needed before a real run | Status |
 | --- | --- |
 | No extracted detail is wrong | Done on the adjusted emails, with one warning about a missing date |
-| The policy list is correct | Passes on the adjusted sample. **Open** for the original data: 0 of 27 senders matched |
-| Names on already filed claims agree with the policy list | Passes on the adjusted sample. **Open** for the original data: all 8 policies differed |
 | Existing claims are looked up again just before filing | Done, tested |
 | Submit works and the claim number is read back | Done on a throwaway copy of the local portal |
 | Failed claims are logged apart from reviews | Done, tested |
@@ -215,7 +213,7 @@ need every open row below done first.
 | Form and login are tried on the insurer's own portal | **Open:** only the local copy has been used |
 | Dry run on the final files, with its log read by the owner | Done for the adjusted sample. **Open** for real claims |
 | Repo is private before any real customer data is used | **Open:** the repo is public |
-| Owner's sign-off | Done for the adjusted sample. **Open** for real claims |
+| Owner's sign-off | Done for the adjusted sample, and for the original sample on 29 December: 12 filed, **0 duplicates**. **The 0 covers only those 12.** Another 10 claims that should be filed are still with the clerk, so count again once they are. **Open** for real claims |
 
 ### How it is enforced
 
@@ -249,6 +247,11 @@ Names are used only to check the policy list. A claim still counts as already fi
 
 6. **28 December 2026, approved real run:** a dry run on the adjusted sample was approved by the owner, then nine claims
    were filed in the local portal and 21 went to review.
+
+7. **29 December 2026, approved real run:** on the original emails with a matching policy list, 12 claims were filed, 17
+   went to review and one (HCE-028) failed before submitting. No filed claim has the same policy number and loss date as
+   another portal claim. That count of 0 covers only the 12 filed so far, not the 10 still to be filed by a clerk.
+   Three claims with no policy number (HCE-007, 018, 026) could not be checked for duplicates and were not filed.
 
 **What the form check showed**
 
